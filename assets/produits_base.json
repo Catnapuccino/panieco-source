@@ -1,0 +1,4901 @@
+[
+{
+"nom": "Faux-filet",
+"synonymes": [
+"faux filet",
+"fauxfilet"
+],
+"famille": "Bœuf",
+"categorie": "Viandes",
+"rayon": "Viandes & poissons",
+"exclus": [
+"sauce",
+"bouillon",
+"soupe",
+"plat",
+"cuisine",
+"conserve",
+"chips",
+"croquette"
+],
+"icone": "🥩"
+},
+{
+"nom": "Steak",
+"synonymes": [
+"steack",
+"steak de boeuf"
+],
+"famille": "Bœuf",
+"categorie": "Viandes",
+"rayon": "Viandes & poissons",
+"exclus": [
+"sauce",
+"bouillon",
+"soupe",
+"plat",
+"cuisine",
+"conserve",
+"chips",
+"croquette"
+],
+"icone": "🥩"
+},
+{
+"nom": "Entrecôte",
+"synonymes": [
+"entrecote"
+],
+"famille": "Bœuf",
+"categorie": "Viandes",
+"rayon": "Viandes & poissons",
+"exclus": [
+"sauce",
+"bouillon",
+"soupe",
+"plat",
+"cuisine",
+"conserve",
+"chips",
+"croquette"
+],
+"icone": "🥩"
+},
+{
+"nom": "Bavette",
+"synonymes": [],
+"famille": "Bœuf",
+"categorie": "Viandes",
+"rayon": "Viandes & poissons",
+"exclus": [
+"sauce",
+"bouillon",
+"soupe",
+"plat",
+"cuisine",
+"conserve",
+"chips",
+"croquette"
+],
+"icone": "🥩"
+},
+{
+"nom": "Rumsteck",
+"synonymes": [
+"rumsteak",
+"romsteck"
+],
+"famille": "Bœuf",
+"categorie": "Viandes",
+"rayon": "Viandes & poissons",
+"exclus": [
+"sauce",
+"bouillon",
+"soupe",
+"plat",
+"cuisine",
+"conserve",
+"chips",
+"croquette"
+],
+"icone": "🥩"
+},
+{
+"nom": "Onglet",
+"synonymes": [],
+"famille": "Bœuf",
+"categorie": "Viandes",
+"rayon": "Viandes & poissons",
+"exclus": [
+"sauce",
+"bouillon",
+"soupe",
+"plat",
+"cuisine",
+"conserve",
+"chips",
+"croquette"
+],
+"icone": "🥩"
+},
+{
+"nom": "Bœuf haché",
+"synonymes": [
+"steak hache",
+"viande hachee boeuf",
+"hache pur boeuf"
+],
+"famille": "Bœuf",
+"categorie": "Viandes",
+"rayon": "Viandes & poissons",
+"exclus": [
+"sauce",
+"bouillon",
+"soupe",
+"plat",
+"cuisine",
+"conserve",
+"chips",
+"croquette"
+],
+"icone": "🥩"
+},
+{
+"nom": "Rôti de bœuf",
+"synonymes": [
+"roti boeuf",
+"rosbif"
+],
+"famille": "Bœuf",
+"categorie": "Viandes",
+"rayon": "Viandes & poissons",
+"exclus": [
+"sauce",
+"bouillon",
+"soupe",
+"plat",
+"cuisine",
+"conserve",
+"chips",
+"croquette"
+],
+"icone": "🥩"
+},
+{
+"nom": "Côte de bœuf",
+"synonymes": [
+"cote boeuf"
+],
+"famille": "Bœuf",
+"categorie": "Viandes",
+"rayon": "Viandes & poissons",
+"exclus": [
+"sauce",
+"bouillon",
+"soupe",
+"plat",
+"cuisine",
+"conserve",
+"chips",
+"croquette"
+],
+"icone": "🥩"
+},
+{
+"nom": "Bœuf à bourguignon",
+"synonymes": [
+"bourguignon",
+"boeuf a braiser",
+"paleron",
+"jarret"
+],
+"famille": "Bœuf",
+"categorie": "Viandes",
+"rayon": "Viandes & poissons",
+"exclus": [
+"sauce",
+"bouillon",
+"soupe",
+"plat",
+"cuisine",
+"conserve",
+"chips",
+"croquette"
+],
+"icone": "🥩"
+},
+{
+"nom": "Tournedos",
+"synonymes": [
+"filet de boeuf"
+],
+"famille": "Bœuf",
+"categorie": "Viandes",
+"rayon": "Viandes & poissons",
+"exclus": [
+"sauce",
+"bouillon",
+"soupe",
+"plat",
+"cuisine",
+"conserve",
+"chips",
+"croquette"
+],
+"icone": "🥩"
+},
+{
+"nom": "Pot-au-feu",
+"synonymes": [
+"gite",
+"macreuse"
+],
+"famille": "Bœuf",
+"categorie": "Viandes",
+"rayon": "Viandes & poissons",
+"exclus": [
+"sauce",
+"bouillon",
+"soupe",
+"plat",
+"cuisine",
+"conserve",
+"chips",
+"croquette"
+],
+"icone": "🥩"
+},
+{
+"nom": "Rôti de porc",
+"synonymes": [
+"roti porc"
+],
+"famille": "Porc",
+"categorie": "Viandes",
+"rayon": "Viandes & poissons",
+"exclus": [
+"sauce",
+"plat",
+"cuisine",
+"conserve",
+"chips"
+],
+"icone": "🥩"
+},
+{
+"nom": "Filet de porc",
+"synonymes": [
+"filet mignon"
+],
+"famille": "Porc",
+"categorie": "Viandes",
+"rayon": "Viandes & poissons",
+"exclus": [
+"sauce",
+"plat",
+"cuisine",
+"conserve",
+"chips"
+],
+"icone": "🥩"
+},
+{
+"nom": "Côte de porc",
+"synonymes": [
+"cote porc",
+"cotelette porc"
+],
+"famille": "Porc",
+"categorie": "Viandes",
+"rayon": "Viandes & poissons",
+"exclus": [
+"sauce",
+"plat",
+"cuisine",
+"conserve",
+"chips"
+],
+"icone": "🥩"
+},
+{
+"nom": "Échine de porc",
+"synonymes": [
+"echine"
+],
+"famille": "Porc",
+"categorie": "Viandes",
+"rayon": "Viandes & poissons",
+"exclus": [
+"sauce",
+"plat",
+"cuisine",
+"conserve",
+"chips"
+],
+"icone": "🥩"
+},
+{
+"nom": "Escalope de porc",
+"synonymes": [],
+"famille": "Porc",
+"categorie": "Viandes",
+"rayon": "Viandes & poissons",
+"exclus": [
+"sauce",
+"plat",
+"cuisine",
+"conserve",
+"chips"
+],
+"icone": "🥩"
+},
+{
+"nom": "Saucisse",
+"synonymes": [
+"chipolata",
+"merguez",
+"saucisse de toulouse"
+],
+"famille": "Porc",
+"categorie": "Viandes",
+"rayon": "Viandes & poissons",
+"exclus": [
+"sauce",
+"plat",
+"cuisine",
+"conserve",
+"chips"
+],
+"icone": "🌭"
+},
+{
+"nom": "Lardons",
+"synonymes": [
+"lardon fume",
+"allumettes"
+],
+"famille": "Porc",
+"categorie": "Viandes",
+"rayon": "Viandes & poissons",
+"exclus": [
+"sauce",
+"plat",
+"cuisine",
+"conserve",
+"chips"
+],
+"icone": "🥓"
+},
+{
+"nom": "Jambon blanc",
+"synonymes": [
+"jambon cuit",
+"jambon de paris"
+],
+"famille": "Porc",
+"categorie": "Viandes",
+"rayon": "Viandes & poissons",
+"exclus": [
+"sauce",
+"plat",
+"cuisine",
+"conserve",
+"chips"
+],
+"icone": "🍖"
+},
+{
+"nom": "Jambon sec",
+"synonymes": [
+"jambon cru",
+"jambon de pays"
+],
+"famille": "Porc",
+"categorie": "Viandes",
+"rayon": "Viandes & poissons",
+"exclus": [
+"sauce",
+"plat",
+"cuisine",
+"conserve",
+"chips"
+],
+"icone": "🥓"
+},
+{
+"nom": "Poitrine de porc",
+"synonymes": [
+"poitrine fraiche",
+"travers"
+],
+"famille": "Porc",
+"categorie": "Viandes",
+"rayon": "Viandes & poissons",
+"exclus": [
+"sauce",
+"plat",
+"cuisine",
+"conserve",
+"chips"
+],
+"icone": "🥓"
+},
+{
+"nom": "Bacon",
+"synonymes": [
+"poitrine fumee"
+],
+"famille": "Porc",
+"categorie": "Viandes",
+"rayon": "Viandes & poissons",
+"exclus": [
+"sauce",
+"plat",
+"cuisine",
+"conserve",
+"chips"
+],
+"icone": "🥓"
+},
+{
+"nom": "Saucisson sec",
+"synonymes": [
+"saucisson"
+],
+"famille": "Porc",
+"categorie": "Viandes",
+"rayon": "Viandes & poissons",
+"exclus": [
+"sauce",
+"plat",
+"cuisine",
+"conserve",
+"chips"
+],
+"icone": "🥓"
+},
+{
+"nom": "Chorizo",
+"synonymes": [],
+"famille": "Porc",
+"categorie": "Viandes",
+"rayon": "Viandes & poissons",
+"exclus": [
+"sauce",
+"plat",
+"cuisine",
+"conserve",
+"chips"
+],
+"icone": "🥓"
+},
+{
+"nom": "Boudin noir",
+"synonymes": [
+"boudin blanc"
+],
+"famille": "Porc",
+"categorie": "Viandes",
+"rayon": "Viandes & poissons",
+"exclus": [
+"sauce",
+"plat",
+"cuisine",
+"conserve",
+"chips"
+],
+"icone": "🥓"
+},
+{
+"nom": "Poulet entier",
+"synonymes": [
+"poulet fermier",
+"poulet roti"
+],
+"famille": "Volaille",
+"categorie": "Viandes",
+"rayon": "Viandes & poissons",
+"exclus": [
+"sauce",
+"plat",
+"cuisine",
+"conserve",
+"chips",
+"nuggets"
+],
+"icone": "🍗"
+},
+{
+"nom": "Blanc de poulet",
+"synonymes": [
+"filet de poulet",
+"escalope de poulet"
+],
+"famille": "Volaille",
+"categorie": "Viandes",
+"rayon": "Viandes & poissons",
+"exclus": [
+"sauce",
+"plat",
+"cuisine",
+"conserve",
+"chips",
+"nuggets"
+],
+"icone": "🍗"
+},
+{
+"nom": "Cuisse de poulet",
+"synonymes": [
+"pilon",
+"haut de cuisse"
+],
+"famille": "Volaille",
+"categorie": "Viandes",
+"rayon": "Viandes & poissons",
+"exclus": [
+"sauce",
+"plat",
+"cuisine",
+"conserve",
+"chips",
+"nuggets"
+],
+"icone": "🍗"
+},
+{
+"nom": "Ailes de poulet",
+"synonymes": [
+"aile de poulet"
+],
+"famille": "Volaille",
+"categorie": "Viandes",
+"rayon": "Viandes & poissons",
+"exclus": [
+"sauce",
+"plat",
+"cuisine",
+"conserve",
+"chips",
+"nuggets"
+],
+"icone": "🍗"
+},
+{
+"nom": "Escalope de dinde",
+"synonymes": [
+"dinde",
+"blanc de dinde"
+],
+"famille": "Volaille",
+"categorie": "Viandes",
+"rayon": "Viandes & poissons",
+"exclus": [
+"sauce",
+"plat",
+"cuisine",
+"conserve",
+"chips",
+"nuggets"
+],
+"icone": "🍗"
+},
+{
+"nom": "Canard",
+"synonymes": [
+"magret de canard",
+"cuisse de canard"
+],
+"famille": "Volaille",
+"categorie": "Viandes",
+"rayon": "Viandes & poissons",
+"exclus": [
+"sauce",
+"plat",
+"cuisine",
+"conserve",
+"chips",
+"nuggets"
+],
+"icone": "🍗"
+},
+{
+"nom": "Lapin",
+"synonymes": [],
+"famille": "Volaille",
+"categorie": "Viandes",
+"rayon": "Viandes & poissons",
+"exclus": [
+"sauce",
+"plat",
+"cuisine",
+"conserve",
+"chips",
+"nuggets"
+],
+"icone": "🥩"
+},
+{
+"nom": "Pintade",
+"synonymes": [],
+"famille": "Volaille",
+"categorie": "Viandes",
+"rayon": "Viandes & poissons",
+"exclus": [
+"sauce",
+"plat",
+"cuisine",
+"conserve",
+"chips",
+"nuggets"
+],
+"icone": "🍗"
+},
+{
+"nom": "Poulet haché",
+"synonymes": [
+"steak hache poulet"
+],
+"famille": "Volaille",
+"categorie": "Viandes",
+"rayon": "Viandes & poissons",
+"exclus": [
+"sauce",
+"plat",
+"cuisine",
+"conserve",
+"chips",
+"nuggets"
+],
+"icone": "🍗"
+},
+{
+"nom": "Foie de veau",
+"synonymes": [
+"foie de volaille",
+"foie"
+],
+"famille": "Abats & autres",
+"categorie": "Viandes",
+"rayon": "Viandes & poissons",
+"exclus": [
+"sauce"
+],
+"icone": "🥩"
+},
+{
+"nom": "Boudin",
+"synonymes": [
+"andouillette"
+],
+"famille": "Abats & autres",
+"categorie": "Viandes",
+"rayon": "Viandes & poissons",
+"exclus": [
+"sauce"
+],
+"icone": "🥓"
+},
+{
+"nom": "Escargots",
+"synonymes": [
+"cuisses de grenouille"
+],
+"famille": "Abats & autres",
+"categorie": "Viandes",
+"rayon": "Viandes & poissons",
+"exclus": [
+"sauce"
+],
+"icone": "🐌"
+},
+{
+"nom": "Saucisse de Francfort",
+"synonymes": [
+"francfort"
+],
+"famille": "Abats & autres",
+"categorie": "Viandes",
+"rayon": "Viandes & poissons",
+"exclus": [
+"sauce"
+],
+"icone": "🌭"
+},
+{
+"nom": "Steak de veau",
+"synonymes": [
+"veau hache"
+],
+"famille": "Abats & autres",
+"categorie": "Viandes",
+"rayon": "Viandes & poissons",
+"exclus": [
+"sauce"
+],
+"icone": "🥩"
+},
+{
+"nom": "Gigot de porc",
+"synonymes": [
+"jambonneau",
+"palette de porc"
+],
+"famille": "Abats & autres",
+"categorie": "Viandes",
+"rayon": "Viandes & poissons",
+"exclus": [
+"sauce"
+],
+"icone": "🥩"
+},
+{
+"nom": "Travers de porc",
+"synonymes": [
+"spare ribs"
+],
+"famille": "Abats & autres",
+"categorie": "Viandes",
+"rayon": "Viandes & poissons",
+"exclus": [
+"sauce"
+],
+"icone": "🍖"
+},
+{
+"nom": "Cuisse de canard confite",
+"synonymes": [
+"confit de canard"
+],
+"famille": "Abats & autres",
+"categorie": "Viandes",
+"rayon": "Viandes & poissons",
+"exclus": [
+"sauce"
+],
+"icone": "🍗"
+},
+{
+"nom": "Paupiettes",
+"synonymes": [
+"paupiette de veau",
+"roti farci"
+],
+"famille": "Abats & autres",
+"categorie": "Viandes",
+"rayon": "Viandes & poissons",
+"exclus": [
+"sauce"
+],
+"icone": "🥩"
+},
+{
+"nom": "Escalope de veau",
+"synonymes": [
+"veau escalope"
+],
+"famille": "Veau & agneau",
+"categorie": "Viandes",
+"rayon": "Viandes & poissons",
+"exclus": [
+"sauce",
+"plat",
+"cuisine",
+"conserve"
+],
+"icone": "🥩"
+},
+{
+"nom": "Rôti de veau",
+"synonymes": [
+"roti veau"
+],
+"famille": "Veau & agneau",
+"categorie": "Viandes",
+"rayon": "Viandes & poissons",
+"exclus": [
+"sauce",
+"plat",
+"cuisine",
+"conserve"
+],
+"icone": "🥩"
+},
+{
+"nom": "Côte de veau",
+"synonymes": [],
+"famille": "Veau & agneau",
+"categorie": "Viandes",
+"rayon": "Viandes & poissons",
+"exclus": [
+"sauce",
+"plat",
+"cuisine",
+"conserve"
+],
+"icone": "🥩"
+},
+{
+"nom": "Blanquette de veau",
+"synonymes": [
+"blanquette",
+"sauté de veau"
+],
+"famille": "Veau & agneau",
+"categorie": "Viandes",
+"rayon": "Viandes & poissons",
+"exclus": [
+"sauce",
+"plat",
+"cuisine",
+"conserve"
+],
+"icone": "🥩"
+},
+{
+"nom": "Gigot d'agneau",
+"synonymes": [
+"gigot"
+],
+"famille": "Veau & agneau",
+"categorie": "Viandes",
+"rayon": "Viandes & poissons",
+"exclus": [
+"sauce",
+"plat",
+"cuisine",
+"conserve"
+],
+"icone": "🥩"
+},
+{
+"nom": "Côtelette d'agneau",
+"synonymes": [
+"cotelette agneau"
+],
+"famille": "Veau & agneau",
+"categorie": "Viandes",
+"rayon": "Viandes & poissons",
+"exclus": [
+"sauce",
+"plat",
+"cuisine",
+"conserve"
+],
+"icone": "🥩"
+},
+{
+"nom": "Épaule d'agneau",
+"synonymes": [
+"epaule agneau",
+"souris d'agneau"
+],
+"famille": "Veau & agneau",
+"categorie": "Viandes",
+"rayon": "Viandes & poissons",
+"exclus": [
+"sauce",
+"plat",
+"cuisine",
+"conserve"
+],
+"icone": "🥩"
+},
+{
+"nom": "Saumon",
+"synonymes": [
+"pave de saumon",
+"filet de saumon",
+"saumon frais"
+],
+"famille": "Poissons",
+"categorie": "Viandes",
+"rayon": "Viandes & poissons",
+"exclus": [
+"sauce",
+"plat",
+"cuisine",
+"chips",
+"pane"
+],
+"icone": "🐟"
+},
+{
+"nom": "Cabillaud",
+"synonymes": [
+"filet de cabillaud",
+"dos de cabillaud",
+"morue"
+],
+"famille": "Poissons",
+"categorie": "Viandes",
+"rayon": "Viandes & poissons",
+"exclus": [
+"sauce",
+"plat",
+"cuisine",
+"chips",
+"pane"
+],
+"icone": "🐟"
+},
+{
+"nom": "Thon",
+"synonymes": [
+"steak de thon",
+"thon frais"
+],
+"famille": "Poissons",
+"categorie": "Viandes",
+"rayon": "Viandes & poissons",
+"exclus": [
+"sauce",
+"plat",
+"cuisine",
+"chips",
+"pane"
+],
+"icone": "🐟"
+},
+{
+"nom": "Truite",
+"synonymes": [
+"filet de truite"
+],
+"famille": "Poissons",
+"categorie": "Viandes",
+"rayon": "Viandes & poissons",
+"exclus": [
+"sauce",
+"plat",
+"cuisine",
+"chips",
+"pane"
+],
+"icone": "🐟"
+},
+{
+"nom": "Crevettes",
+"synonymes": [
+"gambas"
+],
+"famille": "Poissons",
+"categorie": "Viandes",
+"rayon": "Viandes & poissons",
+"exclus": [
+"sauce",
+"plat",
+"cuisine",
+"chips",
+"pane"
+],
+"icone": "🦐"
+},
+{
+"nom": "Moules",
+"synonymes": [],
+"famille": "Poissons",
+"categorie": "Viandes",
+"rayon": "Viandes & poissons",
+"exclus": [
+"sauce",
+"plat",
+"cuisine",
+"chips",
+"pane"
+],
+"icone": "🦪"
+},
+{
+"nom": "Colin",
+"synonymes": [
+"lieu",
+"merlu"
+],
+"famille": "Poissons",
+"categorie": "Viandes",
+"rayon": "Viandes & poissons",
+"exclus": [
+"sauce",
+"plat",
+"cuisine",
+"chips",
+"pane"
+],
+"icone": "🐟"
+},
+{
+"nom": "Sardines",
+"synonymes": [
+"sardine"
+],
+"famille": "Poissons",
+"categorie": "Viandes",
+"rayon": "Viandes & poissons",
+"exclus": [
+"sauce",
+"plat",
+"cuisine",
+"chips",
+"pane"
+],
+"icone": "🐟"
+},
+{
+"nom": "Maquereau",
+"synonymes": [],
+"famille": "Poissons",
+"categorie": "Viandes",
+"rayon": "Viandes & poissons",
+"exclus": [
+"sauce",
+"plat",
+"cuisine",
+"chips",
+"pane"
+],
+"icone": "🐟"
+},
+{
+"nom": "Saumon fumé",
+"synonymes": [
+"saumon fume"
+],
+"famille": "Poissons",
+"categorie": "Viandes",
+"rayon": "Viandes & poissons",
+"exclus": [
+"sauce",
+"plat",
+"cuisine",
+"chips",
+"pane"
+],
+"icone": "🐟"
+},
+{
+"nom": "Thon en boîte",
+"synonymes": [
+"thon naturel",
+"thon a l'huile"
+],
+"famille": "Poissons",
+"categorie": "Viandes",
+"rayon": "Viandes & poissons",
+"exclus": [
+"sauce",
+"plat",
+"cuisine",
+"chips",
+"pane"
+],
+"icone": "🐟"
+},
+{
+"nom": "Pommes",
+"synonymes": [
+"pomme",
+"pomme golden",
+"pomme gala",
+"pomme granny"
+],
+"famille": "Fruits",
+"categorie": "Fruits",
+"rayon": "Fruits & légumes",
+"exclus": [
+"jus",
+"compote",
+"confiture",
+"sirop",
+"yaourt",
+"gateau",
+"tarte",
+"glace"
+],
+"icone": "🍎"
+},
+{
+"nom": "Poires",
+"synonymes": [
+"poire"
+],
+"famille": "Fruits",
+"categorie": "Fruits",
+"rayon": "Fruits & légumes",
+"exclus": [
+"jus",
+"compote",
+"confiture",
+"sirop",
+"yaourt",
+"gateau",
+"tarte",
+"glace"
+],
+"icone": "🍐"
+},
+{
+"nom": "Bananes",
+"synonymes": [
+"banane"
+],
+"famille": "Fruits",
+"categorie": "Fruits",
+"rayon": "Fruits & légumes",
+"exclus": [
+"jus",
+"compote",
+"confiture",
+"sirop",
+"yaourt",
+"gateau",
+"tarte",
+"glace"
+],
+"icone": "🍌"
+},
+{
+"nom": "Oranges",
+"synonymes": [
+"orange"
+],
+"famille": "Fruits",
+"categorie": "Fruits",
+"rayon": "Fruits & légumes",
+"exclus": [
+"jus",
+"compote",
+"confiture",
+"sirop",
+"yaourt",
+"gateau",
+"tarte",
+"glace"
+],
+"icone": "🍊"
+},
+{
+"nom": "Clémentines",
+"synonymes": [
+"clementine",
+"mandarine"
+],
+"famille": "Fruits",
+"categorie": "Fruits",
+"rayon": "Fruits & légumes",
+"exclus": [
+"jus",
+"compote",
+"confiture",
+"sirop",
+"yaourt",
+"gateau",
+"tarte",
+"glace"
+],
+"icone": "🍊"
+},
+{
+"nom": "Citrons",
+"synonymes": [
+"citron"
+],
+"famille": "Fruits",
+"categorie": "Fruits",
+"rayon": "Fruits & légumes",
+"exclus": [
+"jus",
+"compote",
+"confiture",
+"sirop",
+"yaourt",
+"gateau",
+"tarte",
+"glace"
+],
+"icone": "🍋"
+},
+{
+"nom": "Raisin",
+"synonymes": [
+"raisins"
+],
+"famille": "Fruits",
+"categorie": "Fruits",
+"rayon": "Fruits & légumes",
+"exclus": [
+"jus",
+"compote",
+"confiture",
+"sirop",
+"yaourt",
+"gateau",
+"tarte",
+"glace"
+],
+"icone": "🍇"
+},
+{
+"nom": "Fraises",
+"synonymes": [
+"fraise"
+],
+"famille": "Fruits",
+"categorie": "Fruits",
+"rayon": "Fruits & légumes",
+"exclus": [
+"jus",
+"compote",
+"confiture",
+"sirop",
+"yaourt",
+"gateau",
+"tarte",
+"glace"
+],
+"icone": "🍓"
+},
+{
+"nom": "Framboises",
+"synonymes": [
+"framboise"
+],
+"famille": "Fruits",
+"categorie": "Fruits",
+"rayon": "Fruits & légumes",
+"exclus": [
+"jus",
+"compote",
+"confiture",
+"sirop",
+"yaourt",
+"gateau",
+"tarte",
+"glace"
+],
+"icone": "🍓"
+},
+{
+"nom": "Kiwis",
+"synonymes": [
+"kiwi"
+],
+"famille": "Fruits",
+"categorie": "Fruits",
+"rayon": "Fruits & légumes",
+"exclus": [
+"jus",
+"compote",
+"confiture",
+"sirop",
+"yaourt",
+"gateau",
+"tarte",
+"glace"
+],
+"icone": "🥝"
+},
+{
+"nom": "Ananas",
+"synonymes": [],
+"famille": "Fruits",
+"categorie": "Fruits",
+"rayon": "Fruits & légumes",
+"exclus": [
+"jus",
+"compote",
+"confiture",
+"sirop",
+"yaourt",
+"gateau",
+"tarte",
+"glace"
+],
+"icone": "🍍"
+},
+{
+"nom": "Melon",
+"synonymes": [],
+"famille": "Fruits",
+"categorie": "Fruits",
+"rayon": "Fruits & légumes",
+"exclus": [
+"jus",
+"compote",
+"confiture",
+"sirop",
+"yaourt",
+"gateau",
+"tarte",
+"glace"
+],
+"icone": "🍈"
+},
+{
+"nom": "Pastèque",
+"synonymes": [
+"pasteque"
+],
+"famille": "Fruits",
+"categorie": "Fruits",
+"rayon": "Fruits & légumes",
+"exclus": [
+"jus",
+"compote",
+"confiture",
+"sirop",
+"yaourt",
+"gateau",
+"tarte",
+"glace"
+],
+"icone": "🍉"
+},
+{
+"nom": "Pêches",
+"synonymes": [
+"peche",
+"nectarine"
+],
+"famille": "Fruits",
+"categorie": "Fruits",
+"rayon": "Fruits & légumes",
+"exclus": [
+"jus",
+"compote",
+"confiture",
+"sirop",
+"yaourt",
+"gateau",
+"tarte",
+"glace"
+],
+"icone": "🍑"
+},
+{
+"nom": "Abricots",
+"synonymes": [
+"abricot"
+],
+"famille": "Fruits",
+"categorie": "Fruits",
+"rayon": "Fruits & légumes",
+"exclus": [
+"jus",
+"compote",
+"confiture",
+"sirop",
+"yaourt",
+"gateau",
+"tarte",
+"glace"
+],
+"icone": "🍑"
+},
+{
+"nom": "Cerises",
+"synonymes": [
+"cerise"
+],
+"famille": "Fruits",
+"categorie": "Fruits",
+"rayon": "Fruits & légumes",
+"exclus": [
+"jus",
+"compote",
+"confiture",
+"sirop",
+"yaourt",
+"gateau",
+"tarte",
+"glace"
+],
+"icone": "🍒"
+},
+{
+"nom": "Mangue",
+"synonymes": [],
+"famille": "Fruits",
+"categorie": "Fruits",
+"rayon": "Fruits & légumes",
+"exclus": [
+"jus",
+"compote",
+"confiture",
+"sirop",
+"yaourt",
+"gateau",
+"tarte",
+"glace"
+],
+"icone": "🥭"
+},
+{
+"nom": "Avocat",
+"synonymes": [
+"avocats"
+],
+"famille": "Fruits",
+"categorie": "Fruits",
+"rayon": "Fruits & légumes",
+"exclus": [
+"jus",
+"compote",
+"confiture",
+"sirop",
+"yaourt",
+"gateau",
+"tarte",
+"glace"
+],
+"icone": "🥑"
+},
+{
+"nom": "Pamplemousse",
+"synonymes": [],
+"famille": "Fruits",
+"categorie": "Fruits",
+"rayon": "Fruits & légumes",
+"exclus": [
+"jus",
+"compote",
+"confiture",
+"sirop",
+"yaourt",
+"gateau",
+"tarte",
+"glace"
+],
+"icone": "🍊"
+},
+{
+"nom": "Myrtilles",
+"synonymes": [
+"myrtille"
+],
+"famille": "Fruits",
+"categorie": "Fruits",
+"rayon": "Fruits & légumes",
+"exclus": [
+"jus",
+"compote",
+"confiture",
+"sirop",
+"yaourt",
+"gateau",
+"tarte",
+"glace"
+],
+"icone": "🫐"
+},
+{
+"nom": "Carottes",
+"synonymes": [
+"carotte"
+],
+"famille": "Légumes",
+"categorie": "Légumes",
+"rayon": "Fruits & légumes",
+"exclus": [
+"soupe",
+"puree",
+"conserve",
+"surgele",
+"chips",
+"gratin"
+],
+"icone": "🥕"
+},
+{
+"nom": "Pommes de terre",
+"synonymes": [
+"pomme de terre",
+"patate"
+],
+"famille": "Légumes",
+"categorie": "Légumes",
+"rayon": "Fruits & légumes",
+"exclus": [
+"soupe",
+"puree",
+"conserve",
+"surgele",
+"chips",
+"gratin"
+],
+"icone": "🥔"
+},
+{
+"nom": "Tomates",
+"synonymes": [
+"tomate",
+"tomate grappe"
+],
+"famille": "Légumes",
+"categorie": "Légumes",
+"rayon": "Fruits & légumes",
+"exclus": [
+"soupe",
+"puree",
+"conserve",
+"surgele",
+"chips",
+"gratin"
+],
+"icone": "🍅"
+},
+{
+"nom": "Oignons",
+"synonymes": [
+"oignon"
+],
+"famille": "Légumes",
+"categorie": "Légumes",
+"rayon": "Fruits & légumes",
+"exclus": [
+"soupe",
+"puree",
+"conserve",
+"surgele",
+"chips",
+"gratin"
+],
+"icone": "🧅"
+},
+{
+"nom": "Ail",
+"synonymes": [
+"tete d'ail"
+],
+"famille": "Légumes",
+"categorie": "Légumes",
+"rayon": "Fruits & légumes",
+"exclus": [
+"soupe",
+"puree",
+"conserve",
+"surgele",
+"chips",
+"gratin"
+],
+"icone": "🧄"
+},
+{
+"nom": "Courgettes",
+"synonymes": [
+"courgette"
+],
+"famille": "Légumes",
+"categorie": "Légumes",
+"rayon": "Fruits & légumes",
+"exclus": [
+"soupe",
+"puree",
+"conserve",
+"surgele",
+"chips",
+"gratin"
+],
+"icone": "🥒"
+},
+{
+"nom": "Aubergines",
+"synonymes": [
+"aubergine"
+],
+"famille": "Légumes",
+"categorie": "Légumes",
+"rayon": "Fruits & légumes",
+"exclus": [
+"soupe",
+"puree",
+"conserve",
+"surgele",
+"chips",
+"gratin"
+],
+"icone": "🍆"
+},
+{
+"nom": "Poivrons",
+"synonymes": [
+"poivron"
+],
+"famille": "Légumes",
+"categorie": "Légumes",
+"rayon": "Fruits & légumes",
+"exclus": [
+"soupe",
+"puree",
+"conserve",
+"surgele",
+"chips",
+"gratin"
+],
+"icone": "🥬"
+},
+{
+"nom": "Salade",
+"synonymes": [
+"laitue",
+"batavia",
+"mache",
+"roquette"
+],
+"famille": "Légumes",
+"categorie": "Légumes",
+"rayon": "Fruits & légumes",
+"exclus": [
+"soupe",
+"puree",
+"conserve",
+"surgele",
+"chips",
+"gratin"
+],
+"icone": "🥗"
+},
+{
+"nom": "Concombre",
+"synonymes": [],
+"famille": "Légumes",
+"categorie": "Légumes",
+"rayon": "Fruits & légumes",
+"exclus": [
+"soupe",
+"puree",
+"conserve",
+"surgele",
+"chips",
+"gratin"
+],
+"icone": "🥒"
+},
+{
+"nom": "Champignons",
+"synonymes": [
+"champignon de paris"
+],
+"famille": "Légumes",
+"categorie": "Légumes",
+"rayon": "Fruits & légumes",
+"exclus": [
+"soupe",
+"puree",
+"conserve",
+"surgele",
+"chips",
+"gratin"
+],
+"icone": "🍄"
+},
+{
+"nom": "Brocoli",
+"synonymes": [
+"brocolis"
+],
+"famille": "Légumes",
+"categorie": "Légumes",
+"rayon": "Fruits & légumes",
+"exclus": [
+"soupe",
+"puree",
+"conserve",
+"surgele",
+"chips",
+"gratin"
+],
+"icone": "🥦"
+},
+{
+"nom": "Chou-fleur",
+"synonymes": [
+"chou fleur"
+],
+"famille": "Légumes",
+"categorie": "Légumes",
+"rayon": "Fruits & légumes",
+"exclus": [
+"soupe",
+"puree",
+"conserve",
+"surgele",
+"chips",
+"gratin"
+],
+"icone": "🥬"
+},
+{
+"nom": "Haricots verts",
+"synonymes": [
+"haricot vert"
+],
+"famille": "Légumes",
+"categorie": "Légumes",
+"rayon": "Fruits & légumes",
+"exclus": [
+"soupe",
+"puree",
+"conserve",
+"surgele",
+"chips",
+"gratin"
+],
+"icone": "🥬"
+},
+{
+"nom": "Poireaux",
+"synonymes": [
+"poireau"
+],
+"famille": "Légumes",
+"categorie": "Légumes",
+"rayon": "Fruits & légumes",
+"exclus": [
+"soupe",
+"puree",
+"conserve",
+"surgele",
+"chips",
+"gratin"
+],
+"icone": "🥬"
+},
+{
+"nom": "Épinards",
+"synonymes": [
+"epinard"
+],
+"famille": "Légumes",
+"categorie": "Légumes",
+"rayon": "Fruits & légumes",
+"exclus": [
+"soupe",
+"puree",
+"conserve",
+"surgele",
+"chips",
+"gratin"
+],
+"icone": "🥬"
+},
+{
+"nom": "Courge",
+"synonymes": [
+"potiron",
+"butternut"
+],
+"famille": "Légumes",
+"categorie": "Légumes",
+"rayon": "Fruits & légumes",
+"exclus": [
+"soupe",
+"puree",
+"conserve",
+"surgele",
+"chips",
+"gratin"
+],
+"icone": "🎃"
+},
+{
+"nom": "Radis",
+"synonymes": [],
+"famille": "Légumes",
+"categorie": "Légumes",
+"rayon": "Fruits & légumes",
+"exclus": [
+"soupe",
+"puree",
+"conserve",
+"surgele",
+"chips",
+"gratin"
+],
+"icone": "🥬"
+},
+{
+"nom": "Endives",
+"synonymes": [
+"endive"
+],
+"famille": "Légumes",
+"categorie": "Légumes",
+"rayon": "Fruits & légumes",
+"exclus": [
+"soupe",
+"puree",
+"conserve",
+"surgele",
+"chips",
+"gratin"
+],
+"icone": "🥬"
+},
+{
+"nom": "Échalotes",
+"synonymes": [
+"echalote"
+],
+"famille": "Légumes",
+"categorie": "Légumes",
+"rayon": "Fruits & légumes",
+"exclus": [
+"soupe",
+"puree",
+"conserve",
+"surgele",
+"chips",
+"gratin"
+],
+"icone": "🧅"
+},
+{
+"nom": "Céleri",
+"synonymes": [
+"celeri"
+],
+"famille": "Légumes",
+"categorie": "Légumes",
+"rayon": "Fruits & légumes",
+"exclus": [
+"soupe",
+"puree",
+"conserve",
+"surgele",
+"chips",
+"gratin"
+],
+"icone": "🥬"
+},
+{
+"nom": "Lait demi-écrémé",
+"synonymes": [
+"lait demi ecreme",
+"lait 1/2 ecreme"
+],
+"famille": "Lait",
+"categorie": "Laitiers",
+"rayon": "Laitiers & œufs",
+"exclus": [
+"chocolat",
+"fraise",
+"vanille"
+],
+"icone": "🥛"
+},
+{
+"nom": "Lait entier",
+"synonymes": [],
+"famille": "Lait",
+"categorie": "Laitiers",
+"rayon": "Laitiers & œufs",
+"exclus": [
+"chocolat",
+"fraise",
+"vanille"
+],
+"icone": "🥛"
+},
+{
+"nom": "Lait écrémé",
+"synonymes": [
+"lait ecreme"
+],
+"famille": "Lait",
+"categorie": "Laitiers",
+"rayon": "Laitiers & œufs",
+"exclus": [
+"chocolat",
+"fraise",
+"vanille"
+],
+"icone": "🥛"
+},
+{
+"nom": "Lait sans lactose",
+"synonymes": [
+"lait delactose",
+"lait zero lactose"
+],
+"famille": "Lait",
+"categorie": "Laitiers",
+"rayon": "Laitiers & œufs",
+"exclus": [
+"chocolat",
+"fraise",
+"vanille"
+],
+"icone": "🥛"
+},
+{
+"nom": "Lait végétal",
+"synonymes": [
+"lait d'avoine",
+"lait de soja",
+"lait d'amande",
+"boisson avoine",
+"boisson soja",
+"boisson amande"
+],
+"famille": "Lait",
+"categorie": "Laitiers",
+"rayon": "Laitiers & œufs",
+"exclus": [
+"chocolat",
+"fraise",
+"vanille"
+],
+"icone": "🥛"
+},
+{
+"nom": "Emmental",
+"synonymes": [
+"emmental rape",
+"emmenthal"
+],
+"famille": "Fromages",
+"categorie": "Laitiers",
+"rayon": "Laitiers & œufs",
+"exclus": [
+"pizza",
+"gratin",
+"sauce",
+"salade"
+],
+"icone": "🧀"
+},
+{
+"nom": "Comté",
+"synonymes": [
+"comte"
+],
+"famille": "Fromages",
+"categorie": "Laitiers",
+"rayon": "Laitiers & œufs",
+"exclus": [
+"pizza",
+"gratin",
+"sauce",
+"salade"
+],
+"icone": "🧀"
+},
+{
+"nom": "Camembert",
+"synonymes": [],
+"famille": "Fromages",
+"categorie": "Laitiers",
+"rayon": "Laitiers & œufs",
+"exclus": [
+"pizza",
+"gratin",
+"sauce",
+"salade"
+],
+"icone": "🧀"
+},
+{
+"nom": "Brie",
+"synonymes": [],
+"famille": "Fromages",
+"categorie": "Laitiers",
+"rayon": "Laitiers & œufs",
+"exclus": [
+"pizza",
+"gratin",
+"sauce",
+"salade"
+],
+"icone": "🧀"
+},
+{
+"nom": "Mozzarella",
+"synonymes": [],
+"famille": "Fromages",
+"categorie": "Laitiers",
+"rayon": "Laitiers & œufs",
+"exclus": [
+"pizza",
+"gratin",
+"sauce",
+"salade"
+],
+"icone": "🧀"
+},
+{
+"nom": "Chèvre",
+"synonymes": [
+"fromage de chevre",
+"buche de chevre"
+],
+"famille": "Fromages",
+"categorie": "Laitiers",
+"rayon": "Laitiers & œufs",
+"exclus": [
+"pizza",
+"gratin",
+"sauce",
+"salade"
+],
+"icone": "🧀"
+},
+{
+"nom": "Fromage râpé",
+"synonymes": [
+"fromage rape",
+"gruyere rape"
+],
+"famille": "Fromages",
+"categorie": "Laitiers",
+"rayon": "Laitiers & œufs",
+"exclus": [
+"pizza",
+"gratin",
+"sauce",
+"salade"
+],
+"icone": "🧀"
+},
+{
+"nom": "Fromage blanc",
+"synonymes": [],
+"famille": "Fromages",
+"categorie": "Laitiers",
+"rayon": "Laitiers & œufs",
+"exclus": [
+"pizza",
+"gratin",
+"sauce",
+"salade"
+],
+"icone": "🥛"
+},
+{
+"nom": "Parmesan",
+"synonymes": [
+"grana padano"
+],
+"famille": "Fromages",
+"categorie": "Laitiers",
+"rayon": "Laitiers & œufs",
+"exclus": [
+"pizza",
+"gratin",
+"sauce",
+"salade"
+],
+"icone": "🧀"
+},
+{
+"nom": "Raclette",
+"synonymes": [
+"fromage a raclette"
+],
+"famille": "Fromages",
+"categorie": "Laitiers",
+"rayon": "Laitiers & œufs",
+"exclus": [
+"pizza",
+"gratin",
+"sauce",
+"salade"
+],
+"icone": "🧀"
+},
+{
+"nom": "Roquefort",
+"synonymes": [
+"bleu"
+],
+"famille": "Fromages",
+"categorie": "Laitiers",
+"rayon": "Laitiers & œufs",
+"exclus": [
+"pizza",
+"gratin",
+"sauce",
+"salade"
+],
+"icone": "🧀"
+},
+{
+"nom": "Reblochon",
+"synonymes": [],
+"famille": "Fromages",
+"categorie": "Laitiers",
+"rayon": "Laitiers & œufs",
+"exclus": [
+"pizza",
+"gratin",
+"sauce",
+"salade"
+],
+"icone": "🧀"
+},
+{
+"nom": "Feta",
+"synonymes": [],
+"famille": "Fromages",
+"categorie": "Laitiers",
+"rayon": "Laitiers & œufs",
+"exclus": [
+"pizza",
+"gratin",
+"sauce",
+"salade"
+],
+"icone": "🧀"
+},
+{
+"nom": "Fromage frais",
+"synonymes": [
+"st moret",
+"boursin",
+"kiri",
+"vache qui rit"
+],
+"famille": "Fromages",
+"categorie": "Laitiers",
+"rayon": "Laitiers & œufs",
+"exclus": [
+"pizza",
+"gratin",
+"sauce",
+"salade"
+],
+"icone": "🧀"
+},
+{
+"nom": "Yaourt nature",
+"synonymes": [
+"yaourts nature",
+"yogourt"
+],
+"famille": "Yaourts & crèmes",
+"categorie": "Laitiers",
+"rayon": "Laitiers & œufs",
+"exclus": [],
+"icone": "🥛"
+},
+{
+"nom": "Yaourt aux fruits",
+"synonymes": [
+"yaourts fruits"
+],
+"famille": "Yaourts & crèmes",
+"categorie": "Laitiers",
+"rayon": "Laitiers & œufs",
+"exclus": [],
+"icone": "🥛"
+},
+{
+"nom": "Yaourt grec",
+"synonymes": [
+"skyr"
+],
+"famille": "Yaourts & crèmes",
+"categorie": "Laitiers",
+"rayon": "Laitiers & œufs",
+"exclus": [],
+"icone": "🥛"
+},
+{
+"nom": "Crème fraîche",
+"synonymes": [
+"creme fraiche",
+"creme epaisse"
+],
+"famille": "Yaourts & crèmes",
+"categorie": "Laitiers",
+"rayon": "Laitiers & œufs",
+"exclus": [],
+"icone": "🥛"
+},
+{
+"nom": "Crème liquide",
+"synonymes": [
+"creme fleurette",
+"creme entiere"
+],
+"famille": "Yaourts & crèmes",
+"categorie": "Laitiers",
+"rayon": "Laitiers & œufs",
+"exclus": [],
+"icone": "🥛"
+},
+{
+"nom": "Beurre",
+"synonymes": [
+"beurre doux",
+"beurre demi-sel"
+],
+"famille": "Yaourts & crèmes",
+"categorie": "Laitiers",
+"rayon": "Laitiers & œufs",
+"exclus": [],
+"icone": "🧈"
+},
+{
+"nom": "Margarine",
+"synonymes": [],
+"famille": "Yaourts & crèmes",
+"categorie": "Laitiers",
+"rayon": "Laitiers & œufs",
+"exclus": [],
+"icone": "🧈"
+},
+{
+"nom": "Dessert lacté",
+"synonymes": [
+"creme dessert",
+"danette",
+"flan"
+],
+"famille": "Yaourts & crèmes",
+"categorie": "Laitiers",
+"rayon": "Laitiers & œufs",
+"exclus": [],
+"icone": "🍮"
+},
+{
+"nom": "Fromage blanc fruits",
+"synonymes": [
+"petit suisse",
+"petits suisses",
+"faisselle"
+],
+"famille": "Desserts frais",
+"categorie": "Laitiers",
+"rayon": "Laitiers & œufs",
+"exclus": [],
+"icone": "🥛"
+},
+{
+"nom": "Riz au lait",
+"synonymes": [
+"semoule au lait",
+"creme dessert vanille"
+],
+"famille": "Desserts frais",
+"categorie": "Laitiers",
+"rayon": "Laitiers & œufs",
+"exclus": [],
+"icone": "🍚"
+},
+{
+"nom": "Mousse au chocolat",
+"synonymes": [
+"liegeois",
+"ile flottante"
+],
+"famille": "Desserts frais",
+"categorie": "Laitiers",
+"rayon": "Laitiers & œufs",
+"exclus": [],
+"icone": "🍫"
+},
+{
+"nom": "Yaourt à boire",
+"synonymes": [
+"yaourt a boire",
+"kefir",
+"lait ribot"
+],
+"famille": "Desserts frais",
+"categorie": "Laitiers",
+"rayon": "Laitiers & œufs",
+"exclus": [],
+"icone": "🥛"
+},
+{
+"nom": "Glace à l'eau",
+"synonymes": [
+"sorbet",
+"batonnets glaces"
+],
+"famille": "Desserts frais",
+"categorie": "Laitiers",
+"rayon": "Laitiers & œufs",
+"exclus": [],
+"icone": "🍧"
+},
+{
+"nom": "Œufs",
+"synonymes": [
+"oeufs",
+"oeuf",
+"douzaine d'oeufs",
+"oeufs plein air",
+"oeufs bio"
+],
+"famille": "Œufs",
+"categorie": "Laitiers",
+"rayon": "Laitiers & œufs",
+"exclus": [
+"chocolat",
+"paques"
+],
+"icone": "🥚"
+},
+{
+"nom": "Pâtes",
+"synonymes": [
+"pates",
+"spaghetti",
+"penne",
+"fusilli",
+"tagliatelle",
+"coquillettes",
+"macaroni"
+],
+"famille": "Féculents",
+"categorie": "Épicerie",
+"rayon": "Épicerie",
+"exclus": [
+"sauce",
+"plat",
+"cuisine",
+"salade"
+],
+"icone": "🍝"
+},
+{
+"nom": "Riz",
+"synonymes": [
+"riz basmati",
+"riz long",
+"riz complet"
+],
+"famille": "Féculents",
+"categorie": "Épicerie",
+"rayon": "Épicerie",
+"exclus": [
+"sauce",
+"plat",
+"cuisine",
+"salade"
+],
+"icone": "🍚"
+},
+{
+"nom": "Semoule",
+"synonymes": [
+"couscous",
+"boulgour"
+],
+"famille": "Féculents",
+"categorie": "Épicerie",
+"rayon": "Épicerie",
+"exclus": [
+"sauce",
+"plat",
+"cuisine",
+"salade"
+],
+"icone": "🌾"
+},
+{
+"nom": "Lentilles",
+"synonymes": [
+"lentille"
+],
+"famille": "Féculents",
+"categorie": "Épicerie",
+"rayon": "Épicerie",
+"exclus": [
+"sauce",
+"plat",
+"cuisine",
+"salade"
+],
+"icone": "🥣"
+},
+{
+"nom": "Pois chiches",
+"synonymes": [
+"pois chiche"
+],
+"famille": "Féculents",
+"categorie": "Épicerie",
+"rayon": "Épicerie",
+"exclus": [
+"sauce",
+"plat",
+"cuisine",
+"salade"
+],
+"icone": "🥣"
+},
+{
+"nom": "Haricots rouges",
+"synonymes": [
+"haricots blancs"
+],
+"famille": "Féculents",
+"categorie": "Épicerie",
+"rayon": "Épicerie",
+"exclus": [
+"sauce",
+"plat",
+"cuisine",
+"salade"
+],
+"icone": "🥣"
+},
+{
+"nom": "Farine",
+"synonymes": [
+"farine de ble"
+],
+"famille": "Féculents",
+"categorie": "Épicerie",
+"rayon": "Épicerie",
+"exclus": [
+"sauce",
+"plat",
+"cuisine",
+"salade"
+],
+"icone": "🌾"
+},
+{
+"nom": "Pommes de terre en purée",
+"synonymes": [
+"puree flocons"
+],
+"famille": "Féculents",
+"categorie": "Épicerie",
+"rayon": "Épicerie",
+"exclus": [
+"sauce",
+"plat",
+"cuisine",
+"salade"
+],
+"icone": "🥔"
+},
+{
+"nom": "Quinoa",
+"synonymes": [],
+"famille": "Féculents",
+"categorie": "Épicerie",
+"rayon": "Épicerie",
+"exclus": [
+"sauce",
+"plat",
+"cuisine",
+"salade"
+],
+"icone": "🥣"
+},
+{
+"nom": "Huile d'olive",
+"synonymes": [
+"huile olive"
+],
+"famille": "Condiments",
+"categorie": "Épicerie",
+"rayon": "Épicerie",
+"exclus": [],
+"icone": "🫒"
+},
+{
+"nom": "Huile de tournesol",
+"synonymes": [
+"huile"
+],
+"famille": "Condiments",
+"categorie": "Épicerie",
+"rayon": "Épicerie",
+"exclus": [],
+"icone": "🌻"
+},
+{
+"nom": "Vinaigre",
+"synonymes": [
+"vinaigre balsamique"
+],
+"famille": "Condiments",
+"categorie": "Épicerie",
+"rayon": "Épicerie",
+"exclus": [],
+"icone": "🥫"
+},
+{
+"nom": "Sel",
+"synonymes": [
+"sel fin",
+"gros sel"
+],
+"famille": "Condiments",
+"categorie": "Épicerie",
+"rayon": "Épicerie",
+"exclus": [],
+"icone": "🧂"
+},
+{
+"nom": "Poivre",
+"synonymes": [],
+"famille": "Condiments",
+"categorie": "Épicerie",
+"rayon": "Épicerie",
+"exclus": [],
+"icone": "🧂"
+},
+{
+"nom": "Moutarde",
+"synonymes": [],
+"famille": "Condiments",
+"categorie": "Épicerie",
+"rayon": "Épicerie",
+"exclus": [],
+"icone": "🥫"
+},
+{
+"nom": "Ketchup",
+"synonymes": [],
+"famille": "Condiments",
+"categorie": "Épicerie",
+"rayon": "Épicerie",
+"exclus": [],
+"icone": "🥫"
+},
+{
+"nom": "Mayonnaise",
+"synonymes": [],
+"famille": "Condiments",
+"categorie": "Épicerie",
+"rayon": "Épicerie",
+"exclus": [],
+"icone": "🥫"
+},
+{
+"nom": "Sauce tomate",
+"synonymes": [
+"coulis de tomate",
+"passata"
+],
+"famille": "Condiments",
+"categorie": "Épicerie",
+"rayon": "Épicerie",
+"exclus": [],
+"icone": "🥫"
+},
+{
+"nom": "Concentré de tomate",
+"synonymes": [
+"concentre de tomate"
+],
+"famille": "Condiments",
+"categorie": "Épicerie",
+"rayon": "Épicerie",
+"exclus": [],
+"icone": "🥫"
+},
+{
+"nom": "Épices",
+"synonymes": [
+"herbes de provence",
+"paprika",
+"curry"
+],
+"famille": "Condiments",
+"categorie": "Épicerie",
+"rayon": "Épicerie",
+"exclus": [],
+"icone": "🧂"
+},
+{
+"nom": "Bouillon",
+"synonymes": [
+"cube de bouillon",
+"bouillon cube"
+],
+"famille": "Condiments",
+"categorie": "Épicerie",
+"rayon": "Épicerie",
+"exclus": [],
+"icone": "🥣"
+},
+{
+"nom": "Café",
+"synonymes": [
+"cafe moulu",
+"dosettes",
+"capsules",
+"cafe en grains"
+],
+"famille": "Petit-déjeuner",
+"categorie": "Épicerie",
+"rayon": "Épicerie",
+"exclus": [],
+"icone": "☕"
+},
+{
+"nom": "Thé",
+"synonymes": [
+"the",
+"infusion",
+"tisane"
+],
+"famille": "Petit-déjeuner",
+"categorie": "Épicerie",
+"rayon": "Épicerie",
+"exclus": [],
+"icone": "🍵"
+},
+{
+"nom": "Chocolat en poudre",
+"synonymes": [
+"cacao",
+"nesquik"
+],
+"famille": "Petit-déjeuner",
+"categorie": "Épicerie",
+"rayon": "Épicerie",
+"exclus": [],
+"icone": "🍫"
+},
+{
+"nom": "Céréales",
+"synonymes": [
+"cereales",
+"muesli",
+"corn flakes"
+],
+"famille": "Petit-déjeuner",
+"categorie": "Épicerie",
+"rayon": "Épicerie",
+"exclus": [],
+"icone": "🥣"
+},
+{
+"nom": "Confiture",
+"synonymes": [
+"confiture fraise",
+"confiture abricot"
+],
+"famille": "Petit-déjeuner",
+"categorie": "Épicerie",
+"rayon": "Épicerie",
+"exclus": [],
+"icone": "🍓"
+},
+{
+"nom": "Miel",
+"synonymes": [],
+"famille": "Petit-déjeuner",
+"categorie": "Épicerie",
+"rayon": "Épicerie",
+"exclus": [],
+"icone": "🍯"
+},
+{
+"nom": "Pâte à tartiner",
+"synonymes": [
+"nutella"
+],
+"famille": "Petit-déjeuner",
+"categorie": "Épicerie",
+"rayon": "Épicerie",
+"exclus": [],
+"icone": "🍫"
+},
+{
+"nom": "Sucre",
+"synonymes": [
+"sucre en poudre",
+"sucre morceaux"
+],
+"famille": "Petit-déjeuner",
+"categorie": "Épicerie",
+"rayon": "Épicerie",
+"exclus": [],
+"icone": "🥫"
+},
+{
+"nom": "Biscottes",
+"synonymes": [],
+"famille": "Petit-déjeuner",
+"categorie": "Épicerie",
+"rayon": "Épicerie",
+"exclus": [],
+"icone": "🥖"
+},
+{
+"nom": "Pain de mie",
+"synonymes": [
+"pain de mie complet",
+"pain de mie sans croute"
+],
+"famille": "Petit-déjeuner",
+"categorie": "Épicerie",
+"rayon": "Épicerie",
+"exclus": [],
+"icone": "🍞"
+},
+{
+"nom": "Maïs",
+"synonymes": [
+"mais en boite",
+"mais doux"
+],
+"famille": "Conserves",
+"categorie": "Épicerie",
+"rayon": "Épicerie",
+"exclus": [],
+"icone": "🌽"
+},
+{
+"nom": "Petits pois",
+"synonymes": [
+"petits pois carottes"
+],
+"famille": "Conserves",
+"categorie": "Épicerie",
+"rayon": "Épicerie",
+"exclus": [],
+"icone": "🥫"
+},
+{
+"nom": "Haricots verts en boîte",
+"synonymes": [
+"haricots verts conserve"
+],
+"famille": "Conserves",
+"categorie": "Épicerie",
+"rayon": "Épicerie",
+"exclus": [],
+"icone": "🥫"
+},
+{
+"nom": "Tomates pelées",
+"synonymes": [
+"tomates concassees",
+"tomates pelees"
+],
+"famille": "Conserves",
+"categorie": "Épicerie",
+"rayon": "Épicerie",
+"exclus": [],
+"icone": "🍅"
+},
+{
+"nom": "Sardines en boîte",
+"synonymes": [
+"sardines a l'huile"
+],
+"famille": "Conserves",
+"categorie": "Épicerie",
+"rayon": "Épicerie",
+"exclus": [],
+"icone": "🐟"
+},
+{
+"nom": "Raviolis",
+"synonymes": [
+"ravioli",
+"cassoulet"
+],
+"famille": "Conserves",
+"categorie": "Épicerie",
+"rayon": "Épicerie",
+"exclus": [],
+"icone": "🥫"
+},
+{
+"nom": "Chips",
+"synonymes": [
+"chips nature"
+],
+"famille": "Snacking",
+"categorie": "Épicerie",
+"rayon": "Épicerie",
+"exclus": [],
+"icone": "🥔"
+},
+{
+"nom": "Biscuits",
+"synonymes": [
+"biscuits secs",
+"petits beurre",
+"gateaux secs"
+],
+"famille": "Biscuits",
+"categorie": "Biscuits & gâteaux",
+"rayon": "Biscuits & gâteaux",
+"exclus": [],
+"icone": "🍪"
+},
+{
+"nom": "Chocolat",
+"synonymes": [
+"tablette de chocolat",
+"chocolat noir",
+"chocolat au lait"
+],
+"famille": "Chocolat",
+"categorie": "Biscuits & gâteaux",
+"rayon": "Biscuits & gâteaux",
+"exclus": [],
+"icone": "🍫"
+},
+{
+"nom": "Bonbons",
+"synonymes": [],
+"famille": "Confiseries",
+"categorie": "Biscuits & gâteaux",
+"rayon": "Biscuits & gâteaux",
+"exclus": [],
+"icone": "🍬"
+},
+{
+"nom": "Gâteaux",
+"synonymes": [
+"madeleines",
+"brioche",
+"cake"
+],
+"famille": "Gâteaux",
+"categorie": "Biscuits & gâteaux",
+"rayon": "Biscuits & gâteaux",
+"exclus": [],
+"icone": "🍰"
+},
+{
+"nom": "Compotes",
+"synonymes": [
+"compote pomme",
+"gourde compote"
+],
+"famille": "Snacking",
+"categorie": "Épicerie",
+"rayon": "Épicerie",
+"exclus": [],
+"icone": "🍎"
+},
+{
+"nom": "Cacahuètes",
+"synonymes": [
+"noix",
+"amandes",
+"fruits secs"
+],
+"famille": "Snacking",
+"categorie": "Épicerie",
+"rayon": "Épicerie",
+"exclus": [],
+"icone": "🥜"
+},
+{
+"nom": "Pizza fraîche",
+"synonymes": [
+"pizza fraiche",
+"pate a pizza"
+],
+"famille": "Apéritif & sauces",
+"categorie": "Épicerie",
+"rayon": "Épicerie",
+"exclus": [],
+"icone": "🍕"
+},
+{
+"nom": "Olives",
+"synonymes": [
+"olives vertes",
+"olives noires"
+],
+"famille": "Apéritif & sauces",
+"categorie": "Épicerie",
+"rayon": "Épicerie",
+"exclus": [],
+"icone": "🫒"
+},
+{
+"nom": "Cornichons",
+"synonymes": [
+"cornichon"
+],
+"famille": "Apéritif & sauces",
+"categorie": "Épicerie",
+"rayon": "Épicerie",
+"exclus": [],
+"icone": "🥒"
+},
+{
+"nom": "Biscuits apéritif",
+"synonymes": [
+"crackers",
+"tuc",
+"cacahuetes grillees",
+"mix apero"
+],
+"famille": "Apéritif & sauces",
+"categorie": "Épicerie",
+"rayon": "Épicerie",
+"exclus": [],
+"icone": "🥨"
+},
+{
+"nom": "Sauce soja",
+"synonymes": [
+"sauce bolognaise",
+"sauce carbonara",
+"sauce pesto",
+"pesto"
+],
+"famille": "Apéritif & sauces",
+"categorie": "Épicerie",
+"rayon": "Épicerie",
+"exclus": [],
+"icone": "🥫"
+},
+{
+"nom": "Sauce barbecue",
+"synonymes": [
+"sauce burger",
+"sauce salade",
+"vinaigrette"
+],
+"famille": "Apéritif & sauces",
+"categorie": "Épicerie",
+"rayon": "Épicerie",
+"exclus": [],
+"icone": "🥫"
+},
+{
+"nom": "Purée de tomates",
+"synonymes": [
+"puree de tomates"
+],
+"famille": "Apéritif & sauces",
+"categorie": "Épicerie",
+"rayon": "Épicerie",
+"exclus": [],
+"icone": "🥫"
+},
+{
+"nom": "Soupe",
+"synonymes": [
+"soupe de legumes",
+"veloute",
+"gaspacho"
+],
+"famille": "Apéritif & sauces",
+"categorie": "Épicerie",
+"rayon": "Épicerie",
+"exclus": [],
+"icone": "🥣"
+},
+{
+"nom": "Pâte brisée",
+"synonymes": [
+"pate feuilletee",
+"pate brisee",
+"pate sablee"
+],
+"famille": "Apéritif & sauces",
+"categorie": "Épicerie",
+"rayon": "Épicerie",
+"exclus": [],
+"icone": "🥧"
+},
+{
+"nom": "Levure",
+"synonymes": [
+"levure boulangere",
+"sucre vanille",
+"vanille"
+],
+"famille": "Apéritif & sauces",
+"categorie": "Épicerie",
+"rayon": "Épicerie",
+"exclus": [],
+"icone": "🥫"
+},
+{
+"nom": "Chapelure",
+"synonymes": [
+"panure",
+"fecule",
+"maizena"
+],
+"famille": "Apéritif & sauces",
+"categorie": "Épicerie",
+"rayon": "Épicerie",
+"exclus": [],
+"icone": "🥫"
+},
+{
+"nom": "Lait concentré",
+"synonymes": [
+"lait concentre sucre",
+"lait de coco",
+"creme de coco"
+],
+"famille": "Apéritif & sauces",
+"categorie": "Épicerie",
+"rayon": "Épicerie",
+"exclus": [],
+"icone": "🥛"
+},
+{
+"nom": "Nouilles",
+"synonymes": [
+"nouilles instantanees",
+"vermicelles",
+"noodles"
+],
+"famille": "Produits du monde & bio",
+"categorie": "Épicerie",
+"rayon": "Épicerie",
+"exclus": [],
+"icone": "🍜"
+},
+{
+"nom": "Tortillas",
+"synonymes": [
+"wraps",
+"galettes de ble"
+],
+"famille": "Produits du monde & bio",
+"categorie": "Épicerie",
+"rayon": "Épicerie",
+"exclus": [],
+"icone": "🌯"
+},
+{
+"nom": "Sauce piquante",
+"synonymes": [
+"harissa",
+"tabasco",
+"piment"
+],
+"famille": "Produits du monde & bio",
+"categorie": "Épicerie",
+"rayon": "Épicerie",
+"exclus": [],
+"icone": "🥫"
+},
+{
+"nom": "Lait de coco",
+"synonymes": [
+"riz thai",
+"riz jasmin",
+"riz thai"
+],
+"famille": "Produits du monde & bio",
+"categorie": "Épicerie",
+"rayon": "Épicerie",
+"exclus": [],
+"icone": "🥥"
+},
+{
+"nom": "Tofu",
+"synonymes": [
+"steak vegetal",
+"steak de soja",
+"boisson vegetale"
+],
+"famille": "Produits du monde & bio",
+"categorie": "Épicerie",
+"rayon": "Épicerie",
+"exclus": [],
+"icone": "🥫"
+},
+{
+"nom": "Flocons d'avoine",
+"synonymes": [
+"flocons avoine",
+"porridge",
+"granola"
+],
+"famille": "Produits du monde & bio",
+"categorie": "Épicerie",
+"rayon": "Épicerie",
+"exclus": [],
+"icone": "🥣"
+},
+{
+"nom": "Graines",
+"synonymes": [
+"graines de chia",
+"graines de lin",
+"graines de sesame"
+],
+"famille": "Produits du monde & bio",
+"categorie": "Épicerie",
+"rayon": "Épicerie",
+"exclus": [],
+"icone": "🌰"
+},
+{
+"nom": "Beurre de cacahuète",
+"synonymes": [
+"beurre de cacahuete",
+"puree d'amande",
+"tahini"
+],
+"famille": "Produits du monde & bio",
+"categorie": "Épicerie",
+"rayon": "Épicerie",
+"exclus": [],
+"icone": "🥜"
+},
+{
+"nom": "Café soluble",
+"synonymes": [
+"cafe soluble",
+"nescafe",
+"cafe lyophilise"
+],
+"famille": "Boissons",
+"categorie": "Boissons",
+"rayon": "Boissons",
+"exclus": [],
+"icone": "☕"
+},
+{
+"nom": "Chocolat chaud",
+"synonymes": [
+"boisson chocolatee",
+"banania"
+],
+"famille": "Boissons",
+"categorie": "Boissons",
+"rayon": "Boissons",
+"exclus": [],
+"icone": "🍫"
+},
+{
+"nom": "Boisson énergisante",
+"synonymes": [
+"red bull",
+"boisson energisante"
+],
+"famille": "Boissons",
+"categorie": "Boissons",
+"rayon": "Boissons",
+"exclus": [],
+"icone": "🥤"
+},
+{
+"nom": "Thé glacé",
+"synonymes": [
+"the glace",
+"ice tea",
+"lipton"
+],
+"famille": "Boissons",
+"categorie": "Boissons",
+"rayon": "Boissons",
+"exclus": [],
+"icone": "🥤"
+},
+{
+"nom": "Eau aromatisée",
+"synonymes": [
+"eau aromatisee",
+"eau citron"
+],
+"famille": "Boissons",
+"categorie": "Boissons",
+"rayon": "Boissons",
+"exclus": [],
+"icone": "💧"
+},
+{
+"nom": "Cidre",
+"synonymes": [
+"cidre brut",
+"cidre doux"
+],
+"famille": "Boissons",
+"categorie": "Boissons",
+"rayon": "Boissons",
+"exclus": [],
+"icone": "🍺"
+},
+{
+"nom": "Champagne",
+"synonymes": [
+"crémant",
+"cremant",
+"vin mousseux"
+],
+"famille": "Boissons",
+"categorie": "Boissons",
+"rayon": "Boissons",
+"exclus": [],
+"icone": "🍾"
+},
+{
+"nom": "Whisky",
+"synonymes": [
+"vodka",
+"rhum",
+"alcool fort"
+],
+"famille": "Boissons",
+"categorie": "Boissons",
+"rayon": "Boissons",
+"exclus": [],
+"icone": "🥃"
+},
+{
+"nom": "Jus de fruits frais",
+"synonymes": [
+"smoothie",
+"jus presse"
+],
+"famille": "Boissons",
+"categorie": "Boissons",
+"rayon": "Boissons",
+"exclus": [],
+"icone": "🍍"
+},
+{
+"nom": "Lait aromatisé",
+"synonymes": [
+"lait chocolat",
+"lait fraise"
+],
+"famille": "Boissons",
+"categorie": "Boissons",
+"rayon": "Boissons",
+"exclus": [],
+"icone": "🥛"
+},
+{
+"nom": "Eau",
+"synonymes": [
+"eau minérale",
+"eau plate",
+"eau de source",
+"evian",
+"volvic"
+],
+"famille": "Boissons",
+"categorie": "Boissons",
+"rayon": "Boissons",
+"exclus": [],
+"icone": "💧"
+},
+{
+"nom": "Eau gazeuse",
+"synonymes": [
+"eau petillante",
+"perrier",
+"san pellegrino"
+],
+"famille": "Boissons",
+"categorie": "Boissons",
+"rayon": "Boissons",
+"exclus": [],
+"icone": "💧"
+},
+{
+"nom": "Jus d'orange",
+"synonymes": [
+"jus d'orange pressé",
+"jus orange"
+],
+"famille": "Boissons",
+"categorie": "Boissons",
+"rayon": "Boissons",
+"exclus": [],
+"icone": "🍊"
+},
+{
+"nom": "Jus de pomme",
+"synonymes": [
+"jus pomme"
+],
+"famille": "Boissons",
+"categorie": "Boissons",
+"rayon": "Boissons",
+"exclus": [],
+"icone": "🍎"
+},
+{
+"nom": "Jus multifruits",
+"synonymes": [
+"multifruits",
+"jus multi fruits"
+],
+"famille": "Boissons",
+"categorie": "Boissons",
+"rayon": "Boissons",
+"exclus": [],
+"icone": "🧃"
+},
+{
+"nom": "Soda",
+"synonymes": [
+"cola",
+"coca-cola",
+"coca cola",
+"pepsi"
+],
+"famille": "Boissons",
+"categorie": "Boissons",
+"rayon": "Boissons",
+"exclus": [],
+"icone": "🥤"
+},
+{
+"nom": "Limonade",
+"synonymes": [
+"orangina",
+"schweppes"
+],
+"famille": "Boissons",
+"categorie": "Boissons",
+"rayon": "Boissons",
+"exclus": [],
+"icone": "🥤"
+},
+{
+"nom": "Sirop",
+"synonymes": [],
+"famille": "Boissons",
+"categorie": "Boissons",
+"rayon": "Boissons",
+"exclus": [],
+"icone": "🥤"
+},
+{
+"nom": "Bière",
+"synonymes": [
+"biere",
+"bière blonde",
+"biere blonde"
+],
+"famille": "Boissons",
+"categorie": "Boissons",
+"rayon": "Boissons",
+"exclus": [],
+"icone": "🍺"
+},
+{
+"nom": "Vin rouge",
+"synonymes": [
+"vin"
+],
+"famille": "Boissons",
+"categorie": "Boissons",
+"rayon": "Boissons",
+"exclus": [],
+"icone": "🍷"
+},
+{
+"nom": "Vin blanc",
+"synonymes": [
+"vin rose",
+"rose"
+],
+"famille": "Boissons",
+"categorie": "Boissons",
+"rayon": "Boissons",
+"exclus": [],
+"icone": "🍷"
+},
+{
+"nom": "Jus de raisin",
+"synonymes": [
+"jus de tomate",
+"jus de pamplemousse"
+],
+"famille": "Boissons",
+"categorie": "Boissons",
+"rayon": "Boissons",
+"exclus": [],
+"icone": "🍇"
+},
+{
+"nom": "Baguette",
+"synonymes": [
+"baguette tradition"
+],
+"famille": "Pains",
+"categorie": "Boulangerie",
+"rayon": "Boulangerie",
+"exclus": [],
+"icone": "🥖"
+},
+{
+"nom": "Pain complet",
+"synonymes": [
+"pain aux cereales",
+"pain de campagne"
+],
+"famille": "Pains",
+"categorie": "Boulangerie",
+"rayon": "Boulangerie",
+"exclus": [],
+"icone": "🍞"
+},
+{
+"nom": "Brioche",
+"synonymes": [
+"brioche tranchee"
+],
+"famille": "Pains",
+"categorie": "Boulangerie",
+"rayon": "Boulangerie",
+"exclus": [],
+"icone": "🍞"
+},
+{
+"nom": "Croissants",
+"synonymes": [
+"croissant",
+"pains au chocolat",
+"viennoiserie"
+],
+"famille": "Pains",
+"categorie": "Boulangerie",
+"rayon": "Boulangerie",
+"exclus": [],
+"icone": "🥐"
+},
+{
+"nom": "Pain burger",
+"synonymes": [
+"pain hamburger",
+"pain hot dog"
+],
+"famille": "Pains",
+"categorie": "Boulangerie",
+"rayon": "Boulangerie",
+"exclus": [],
+"icone": "🍞"
+},
+{
+"nom": "Fruits surgelés",
+"synonymes": [
+"fruits rouges surgeles",
+"framboises surgelees"
+],
+"famille": "Surgelés",
+"categorie": "Surgelés",
+"rayon": "Surgelés",
+"exclus": [],
+"icone": "🍓"
+},
+{
+"nom": "Crevettes surgelées",
+"synonymes": [
+"crevettes cuites",
+"poisson surgele",
+"filets de poisson"
+],
+"famille": "Surgelés",
+"categorie": "Surgelés",
+"rayon": "Surgelés",
+"exclus": [],
+"icone": "🦐"
+},
+{
+"nom": "Légumes verts surgelés",
+"synonymes": [
+"brocolis surgeles",
+"haricots verts surgeles"
+],
+"famille": "Surgelés",
+"categorie": "Surgelés",
+"rayon": "Surgelés",
+"exclus": [],
+"icone": "🥦"
+},
+{
+"nom": "Pâte feuilletée surgelée",
+"synonymes": [
+"pate a tarte surgelee"
+],
+"famille": "Surgelés",
+"categorie": "Surgelés",
+"rayon": "Surgelés",
+"exclus": [],
+"icone": "🥧"
+},
+{
+"nom": "Viennoiseries surgelées",
+"synonymes": [
+"croissants surgeles",
+"pains au chocolat surgeles"
+],
+"famille": "Surgelés",
+"categorie": "Surgelés",
+"rayon": "Surgelés",
+"exclus": [],
+"icone": "🥐"
+},
+{
+"nom": "Beignets de calamar",
+"synonymes": [
+"calamars",
+"fruits de mer surgeles"
+],
+"famille": "Surgelés",
+"categorie": "Surgelés",
+"rayon": "Surgelés",
+"exclus": [],
+"icone": "🦑"
+},
+{
+"nom": "Galettes de légumes",
+"synonymes": [
+"galettes de pommes de terre",
+"rosti",
+"croquettes de pommes de terre"
+],
+"famille": "Surgelés",
+"categorie": "Surgelés",
+"rayon": "Surgelés",
+"exclus": [],
+"icone": "🥦"
+},
+{
+"nom": "Burgers surgelés",
+"synonymes": [
+"burger",
+"steak hache surgele"
+],
+"famille": "Surgelés",
+"categorie": "Surgelés",
+"rayon": "Surgelés",
+"exclus": [],
+"icone": "🍔"
+},
+{
+"nom": "Légumes surgelés",
+"synonymes": [
+"haricots verts surgeles",
+"poelee de legumes",
+"epinards surgeles"
+],
+"famille": "Surgelés",
+"categorie": "Surgelés",
+"rayon": "Surgelés",
+"exclus": [],
+"icone": "🥦"
+},
+{
+"nom": "Frites surgelées",
+"synonymes": [
+"frites",
+"pommes noisettes"
+],
+"famille": "Surgelés",
+"categorie": "Surgelés",
+"rayon": "Surgelés",
+"exclus": [],
+"icone": "🍟"
+},
+{
+"nom": "Pizza surgelée",
+"synonymes": [
+"pizza",
+"pizza margherita",
+"pizza 4 fromages"
+],
+"famille": "Surgelés",
+"categorie": "Surgelés",
+"rayon": "Surgelés",
+"exclus": [],
+"icone": "🍕"
+},
+{
+"nom": "Poisson pané",
+"synonymes": [
+"poisson pane",
+"nuggets de poisson",
+"croquettes"
+],
+"famille": "Surgelés",
+"categorie": "Surgelés",
+"rayon": "Surgelés",
+"exclus": [],
+"icone": "🐟"
+},
+{
+"nom": "Glace",
+"synonymes": [
+"creme glacee",
+"bac de glace",
+"cornets"
+],
+"famille": "Surgelés",
+"categorie": "Surgelés",
+"rayon": "Surgelés",
+"exclus": [],
+"icone": "🍦"
+},
+{
+"nom": "Steak haché surgelé",
+"synonymes": [
+"steaks haches surgeles"
+],
+"famille": "Surgelés",
+"categorie": "Surgelés",
+"rayon": "Surgelés",
+"exclus": [],
+"icone": "🥩"
+},
+{
+"nom": "Nuggets",
+"synonymes": [
+"nuggets de poulet",
+"cordon bleu"
+],
+"famille": "Surgelés",
+"categorie": "Surgelés",
+"rayon": "Surgelés",
+"exclus": [],
+"icone": "🍗"
+},
+{
+"nom": "Plats cuisinés surgelés",
+"synonymes": [
+"lasagnes",
+"hachis parmentier"
+],
+"famille": "Surgelés",
+"categorie": "Surgelés",
+"rayon": "Surgelés",
+"exclus": [],
+"icone": "🍲"
+},
+{
+"nom": "Piles",
+"synonymes": [
+"pile aa",
+"pile aaa",
+"ampoule"
+],
+"famille": "Maison",
+"categorie": "Maison & hygiène",
+"rayon": "Maison & hygiène",
+"exclus": [],
+"icone": "🔋"
+},
+{
+"nom": "Bougies",
+"synonymes": [
+"allume feu",
+"allumettes",
+"briquet"
+],
+"famille": "Maison",
+"categorie": "Maison & hygiène",
+"rayon": "Maison & hygiène",
+"exclus": [],
+"icone": "🧴"
+},
+{
+"nom": "Sacs de congélation",
+"synonymes": [
+"sac congelation",
+"sacs fraicheur"
+],
+"famille": "Maison",
+"categorie": "Maison & hygiène",
+"rayon": "Maison & hygiène",
+"exclus": [],
+"icone": "🧊"
+},
+{
+"nom": "Désodorisant",
+"synonymes": [
+"desodorisant maison",
+"spray"
+],
+"famille": "Maison",
+"categorie": "Maison & hygiène",
+"rayon": "Maison & hygiène",
+"exclus": [],
+"icone": "🧴"
+},
+{
+"nom": "Vinaigre ménager",
+"synonymes": [
+"vinaigre blanc",
+"bicarbonate",
+"cristaux de soude"
+],
+"famille": "Maison",
+"categorie": "Maison & hygiène",
+"rayon": "Maison & hygiène",
+"exclus": [],
+"icone": "🥫"
+},
+{
+"nom": "Détartrant",
+"synonymes": [
+"dégraissant",
+"degraissant",
+"anticalcaire"
+],
+"famille": "Maison",
+"categorie": "Maison & hygiène",
+"rayon": "Maison & hygiène",
+"exclus": [],
+"icone": "🧴"
+},
+{
+"nom": "Gants ménage",
+"synonymes": [
+"gants de menage",
+"serpillière",
+"serpilliere",
+"balai"
+],
+"famille": "Maison",
+"categorie": "Maison & hygiène",
+"rayon": "Maison & hygiène",
+"exclus": [],
+"icone": "🧤"
+},
+{
+"nom": "Lessive main",
+"synonymes": [
+"lessive a la main",
+"savon de marseille"
+],
+"famille": "Maison",
+"categorie": "Maison & hygiène",
+"rayon": "Maison & hygiène",
+"exclus": [],
+"icone": "🧴"
+},
+{
+"nom": "Cire",
+"synonymes": [
+"produit meubles",
+"lave-vitres",
+"lave vitres",
+"nettoyant vitres"
+],
+"famille": "Maison",
+"categorie": "Maison & hygiène",
+"rayon": "Maison & hygiène",
+"exclus": [],
+"icone": "🧴"
+},
+{
+"nom": "Film étirable",
+"synonymes": [
+"film etirable",
+"barquettes alu",
+"boite de conservation"
+],
+"famille": "Maison",
+"categorie": "Maison & hygiène",
+"rayon": "Maison & hygiène",
+"exclus": [],
+"icone": "🧴"
+},
+{
+"nom": "Papier toilette",
+"synonymes": [
+"papier hygienique",
+"pq"
+],
+"famille": "Maison",
+"categorie": "Maison & hygiène",
+"rayon": "Maison & hygiène",
+"exclus": [],
+"icone": "🧻"
+},
+{
+"nom": "Essuie-tout",
+"synonymes": [
+"sopalin",
+"papier absorbant"
+],
+"famille": "Maison",
+"categorie": "Maison & hygiène",
+"rayon": "Maison & hygiène",
+"exclus": [],
+"icone": "🧻"
+},
+{
+"nom": "Liquide vaisselle",
+"synonymes": [
+"produit vaisselle"
+],
+"famille": "Maison",
+"categorie": "Maison & hygiène",
+"rayon": "Maison & hygiène",
+"exclus": [],
+"icone": "🧴"
+},
+{
+"nom": "Lessive",
+"synonymes": [
+"lessive liquide",
+"lessive capsules",
+"lessive poudre"
+],
+"famille": "Maison",
+"categorie": "Maison & hygiène",
+"rayon": "Maison & hygiène",
+"exclus": [],
+"icone": "🧺"
+},
+{
+"nom": "Adoucissant",
+"synonymes": [],
+"famille": "Maison",
+"categorie": "Maison & hygiène",
+"rayon": "Maison & hygiène",
+"exclus": [],
+"icone": "🧴"
+},
+{
+"nom": "Éponges",
+"synonymes": [
+"eponge",
+"tampon a recurer"
+],
+"famille": "Maison",
+"categorie": "Maison & hygiène",
+"rayon": "Maison & hygiène",
+"exclus": [],
+"icone": "🧽"
+},
+{
+"nom": "Sacs poubelle",
+"synonymes": [
+"sac poubelle"
+],
+"famille": "Maison",
+"categorie": "Maison & hygiène",
+"rayon": "Maison & hygiène",
+"exclus": [],
+"icone": "🧴"
+},
+{
+"nom": "Pastilles lave-vaisselle",
+"synonymes": [
+"tablettes lave vaisselle",
+"lave-vaisselle"
+],
+"famille": "Maison",
+"categorie": "Maison & hygiène",
+"rayon": "Maison & hygiène",
+"exclus": [],
+"icone": "🧴"
+},
+{
+"nom": "Nettoyant multi-usages",
+"synonymes": [
+"nettoyant sol",
+"javel",
+"produit menager"
+],
+"famille": "Maison",
+"categorie": "Maison & hygiène",
+"rayon": "Maison & hygiène",
+"exclus": [],
+"icone": "🧴"
+},
+{
+"nom": "Papier aluminium",
+"synonymes": [
+"film alimentaire",
+"papier cuisson"
+],
+"famille": "Maison",
+"categorie": "Maison & hygiène",
+"rayon": "Maison & hygiène",
+"exclus": [],
+"icone": "🧴"
+},
+{
+"nom": "Crème hydratante",
+"synonymes": [
+"creme visage",
+"creme mains",
+"lait corporel"
+],
+"famille": "Hygiène",
+"categorie": "Maison & hygiène",
+"rayon": "Maison & hygiène",
+"exclus": [],
+"icone": "🧴"
+},
+{
+"nom": "Après-shampoing",
+"synonymes": [
+"apres shampoing",
+"masque cheveux",
+"soin cheveux"
+],
+"famille": "Hygiène",
+"categorie": "Maison & hygiène",
+"rayon": "Maison & hygiène",
+"exclus": [],
+"icone": "🧴"
+},
+{
+"nom": "Gel intime",
+"synonymes": [
+"toilette intime",
+"lingettes intimes"
+],
+"famille": "Hygiène",
+"categorie": "Maison & hygiène",
+"rayon": "Maison & hygiène",
+"exclus": [],
+"icone": "🧴"
+},
+{
+"nom": "Bain de bouche",
+"synonymes": [
+"fil dentaire",
+"brossettes"
+],
+"famille": "Hygiène",
+"categorie": "Maison & hygiène",
+"rayon": "Maison & hygiène",
+"exclus": [],
+"icone": "🧴"
+},
+{
+"nom": "Rasage",
+"synonymes": [
+"mousse a raser",
+"lame de rasoir",
+"gel a raser"
+],
+"famille": "Hygiène",
+"categorie": "Maison & hygiène",
+"rayon": "Maison & hygiène",
+"exclus": [],
+"icone": "🪒"
+},
+{
+"nom": "Protection solaire",
+"synonymes": [
+"creme solaire",
+"ecran solaire",
+"spray solaire"
+],
+"famille": "Hygiène",
+"categorie": "Maison & hygiène",
+"rayon": "Maison & hygiène",
+"exclus": [],
+"icone": "🧴"
+},
+{
+"nom": "Pansements",
+"synonymes": [
+"pansement",
+"compresses",
+"desinfectant"
+],
+"famille": "Hygiène",
+"categorie": "Maison & hygiène",
+"rayon": "Maison & hygiène",
+"exclus": [],
+"icone": "🩹"
+},
+{
+"nom": "Paracétamol",
+"synonymes": [
+"paracetamol",
+"doliprane",
+"aspirine"
+],
+"famille": "Hygiène",
+"categorie": "Maison & hygiène",
+"rayon": "Maison & hygiène",
+"exclus": [],
+"icone": "💊"
+},
+{
+"nom": "Mouchoirs en papier",
+"synonymes": [
+"mouchoirs boite",
+"mouchoirs de poche"
+],
+"famille": "Hygiène",
+"categorie": "Maison & hygiène",
+"rayon": "Maison & hygiène",
+"exclus": [],
+"icone": "🧻"
+},
+{
+"nom": "Savon main",
+"synonymes": [
+"savon pour les mains",
+"gel hydroalcoolique"
+],
+"famille": "Hygiène",
+"categorie": "Maison & hygiène",
+"rayon": "Maison & hygiène",
+"exclus": [],
+"icone": "🧼"
+},
+{
+"nom": "Dentifrice",
+"synonymes": [],
+"famille": "Hygiène",
+"categorie": "Maison & hygiène",
+"rayon": "Maison & hygiène",
+"exclus": [],
+"icone": "🧴"
+},
+{
+"nom": "Brosse à dents",
+"synonymes": [
+"brosse a dents"
+],
+"famille": "Hygiène",
+"categorie": "Maison & hygiène",
+"rayon": "Maison & hygiène",
+"exclus": [],
+"icone": "🪥"
+},
+{
+"nom": "Shampoing",
+"synonymes": [],
+"famille": "Hygiène",
+"categorie": "Maison & hygiène",
+"rayon": "Maison & hygiène",
+"exclus": [],
+"icone": "🧴"
+},
+{
+"nom": "Gel douche",
+"synonymes": [
+"savon liquide",
+"savon"
+],
+"famille": "Hygiène",
+"categorie": "Maison & hygiène",
+"rayon": "Maison & hygiène",
+"exclus": [],
+"icone": "🧴"
+},
+{
+"nom": "Déodorant",
+"synonymes": [
+"deodorant"
+],
+"famille": "Hygiène",
+"categorie": "Maison & hygiène",
+"rayon": "Maison & hygiène",
+"exclus": [],
+"icone": "🧴"
+},
+{
+"nom": "Mouchoirs",
+"synonymes": [
+"mouchoir",
+"kleenex"
+],
+"famille": "Hygiène",
+"categorie": "Maison & hygiène",
+"rayon": "Maison & hygiène",
+"exclus": [],
+"icone": "🧻"
+},
+{
+"nom": "Coton",
+"synonymes": [
+"cotons",
+"cotons-tiges",
+"coton tige"
+],
+"famille": "Hygiène",
+"categorie": "Maison & hygiène",
+"rayon": "Maison & hygiène",
+"exclus": [],
+"icone": "🧴"
+},
+{
+"nom": "Rasoirs",
+"synonymes": [
+"rasoir",
+"mousse a raser"
+],
+"famille": "Hygiène",
+"categorie": "Maison & hygiène",
+"rayon": "Maison & hygiène",
+"exclus": [],
+"icone": "🪒"
+},
+{
+"nom": "Couches",
+"synonymes": [
+"couche",
+"lingettes"
+],
+"famille": "Hygiène",
+"categorie": "Maison & hygiène",
+"rayon": "Maison & hygiène",
+"exclus": [],
+"icone": "🧴"
+},
+{
+"nom": "Protections hygiéniques",
+"synonymes": [
+"serviettes hygieniques",
+"tampons"
+],
+"famille": "Hygiène",
+"categorie": "Maison & hygiène",
+"rayon": "Maison & hygiène",
+"exclus": [],
+"icone": "🧴"
+},
+{
+"nom": "Pâté",
+"synonymes": [
+"pate",
+"pate de campagne",
+"pate en croute"
+],
+"famille": "Charcuterie",
+"categorie": "Charcuterie & traiteur",
+"rayon": "Charcuterie & traiteur",
+"exclus": [],
+"icone": "🥓"
+},
+{
+"nom": "Rillettes",
+"synonymes": [
+"rillettes de porc",
+"rillettes de canard"
+],
+"famille": "Charcuterie",
+"categorie": "Charcuterie & traiteur",
+"rayon": "Charcuterie & traiteur",
+"exclus": [],
+"icone": "🥓"
+},
+{
+"nom": "Jambon de volaille",
+"synonymes": [
+"blanc de dinde tranche"
+],
+"famille": "Charcuterie",
+"categorie": "Charcuterie & traiteur",
+"rayon": "Charcuterie & traiteur",
+"exclus": [],
+"icone": "🍗"
+},
+{
+"nom": "Saucisse de Strasbourg",
+"synonymes": [
+"knacki",
+"knacks",
+"saucisse cocktail"
+],
+"famille": "Charcuterie",
+"categorie": "Charcuterie & traiteur",
+"rayon": "Charcuterie & traiteur",
+"exclus": [],
+"icone": "🌭"
+},
+{
+"nom": "Salami",
+"synonymes": [
+"saucisson sec tranche",
+"rosette"
+],
+"famille": "Charcuterie",
+"categorie": "Charcuterie & traiteur",
+"rayon": "Charcuterie & traiteur",
+"exclus": [],
+"icone": "🌭"
+},
+{
+"nom": "Quenelles",
+"synonymes": [
+"quenelle"
+],
+"famille": "Charcuterie",
+"categorie": "Charcuterie & traiteur",
+"rayon": "Charcuterie & traiteur",
+"exclus": [],
+"icone": "🥟"
+},
+{
+"nom": "Tarte salée",
+"synonymes": [
+"quiche",
+"quiche lorraine",
+"tarte au fromage"
+],
+"famille": "Charcuterie",
+"categorie": "Charcuterie & traiteur",
+"rayon": "Charcuterie & traiteur",
+"exclus": [],
+"icone": "🥧"
+},
+{
+"nom": "Salade traiteur",
+"synonymes": [
+"taboule",
+"salade piemontaise",
+"carottes rapees"
+],
+"famille": "Charcuterie",
+"categorie": "Charcuterie & traiteur",
+"rayon": "Charcuterie & traiteur",
+"exclus": [],
+"icone": "🥗"
+},
+{
+"nom": "Houmous",
+"synonymes": [
+"tzatziki",
+"guacamole"
+],
+"famille": "Charcuterie",
+"categorie": "Charcuterie & traiteur",
+"rayon": "Charcuterie & traiteur",
+"exclus": [],
+"icone": "🥣"
+},
+{
+"nom": "Plat cuisiné frais",
+"synonymes": [
+"lasagnes fraiches",
+"gratin dauphinois",
+"hachis"
+],
+"famille": "Charcuterie",
+"categorie": "Charcuterie & traiteur",
+"rayon": "Charcuterie & traiteur",
+"exclus": [],
+"icone": "🍲"
+},
+{
+"nom": "Lait infantile",
+"synonymes": [
+"lait bebe",
+"lait 1er age",
+"lait 2eme age",
+"lait de croissance"
+],
+"famille": "Bébé",
+"categorie": "Bébé & enfant",
+"rayon": "Bébé & animaux",
+"exclus": [],
+"icone": "🥛"
+},
+{
+"nom": "Petits pots",
+"synonymes": [
+"petit pot",
+"puree bebe"
+],
+"famille": "Bébé",
+"categorie": "Bébé & enfant",
+"rayon": "Bébé & animaux",
+"exclus": [],
+"icone": "🍼"
+},
+{
+"nom": "Céréales bébé",
+"synonymes": [
+"cereales infantiles"
+],
+"famille": "Bébé",
+"categorie": "Bébé & enfant",
+"rayon": "Bébé & animaux",
+"exclus": [],
+"icone": "🥣"
+},
+{
+"nom": "Couches bébé",
+"synonymes": [
+"couches taille 3",
+"couches taille 4"
+],
+"famille": "Bébé",
+"categorie": "Bébé & enfant",
+"rayon": "Bébé & animaux",
+"exclus": [],
+"icone": "🍼"
+},
+{
+"nom": "Lingettes bébé",
+"synonymes": [
+"lingettes bebe"
+],
+"famille": "Bébé",
+"categorie": "Bébé & enfant",
+"rayon": "Bébé & animaux",
+"exclus": [],
+"icone": "🧻"
+},
+{
+"nom": "Biscuits bébé",
+"synonymes": [
+"biscuit bebe",
+"galette bebe"
+],
+"famille": "Bébé",
+"categorie": "Bébé & enfant",
+"rayon": "Bébé & animaux",
+"exclus": [],
+"icone": "🍪"
+},
+{
+"nom": "Compote bébé",
+"synonymes": [
+"gourde bebe"
+],
+"famille": "Bébé",
+"categorie": "Bébé & enfant",
+"rayon": "Bébé & animaux",
+"exclus": [],
+"icone": "🍎"
+},
+{
+"nom": "Croquettes chien",
+"synonymes": [
+"croquettes pour chien"
+],
+"famille": "Animaux",
+"categorie": "Animaux",
+"rayon": "Bébé & animaux",
+"exclus": [],
+"icone": "🐶"
+},
+{
+"nom": "Croquettes chat",
+"synonymes": [
+"croquettes pour chat"
+],
+"famille": "Animaux",
+"categorie": "Animaux",
+"rayon": "Bébé & animaux",
+"exclus": [],
+"icone": "🐱"
+},
+{
+"nom": "Pâtée chat",
+"synonymes": [
+"pate chat",
+"patee pour chat",
+"sachets fraicheur chat"
+],
+"famille": "Animaux",
+"categorie": "Animaux",
+"rayon": "Bébé & animaux",
+"exclus": [],
+"icone": "🐱"
+},
+{
+"nom": "Pâtée chien",
+"synonymes": [
+"pate chien",
+"boite chien"
+],
+"famille": "Animaux",
+"categorie": "Animaux",
+"rayon": "Bébé & animaux",
+"exclus": [],
+"icone": "🐶"
+},
+{
+"nom": "Litière chat",
+"synonymes": [
+"litiere",
+"litiere agglomerante"
+],
+"famille": "Animaux",
+"categorie": "Animaux",
+"rayon": "Bébé & animaux",
+"exclus": [],
+"icone": "🐱"
+},
+{
+"nom": "Friandises chien",
+"synonymes": [
+"friandises chat",
+"os a macher"
+],
+"famille": "Animaux",
+"categorie": "Animaux",
+"rayon": "Bébé & animaux",
+"exclus": [],
+"icone": "🐶"
+},
+{
+"nom": "Palets bretons",
+"synonymes": [
+"palet breton",
+"palets",
+"galettes bretonnes"
+],
+"famille": "Biscuits",
+"categorie": "Biscuits & gâteaux",
+"rayon": "Biscuits & gâteaux",
+"exclus": [
+"sauce",
+"soupe",
+"plat"
+],
+"icone": "🍪"
+},
+{
+"nom": "Petits-beurre",
+"synonymes": [
+"petit beurre"
+],
+"famille": "Biscuits",
+"categorie": "Biscuits & gâteaux",
+"rayon": "Biscuits & gâteaux",
+"exclus": [
+"sauce",
+"soupe",
+"plat"
+],
+"icone": "🍪"
+},
+{
+"nom": "Sablés",
+"synonymes": [
+"sable",
+"sables"
+],
+"famille": "Biscuits",
+"categorie": "Biscuits & gâteaux",
+"rayon": "Biscuits & gâteaux",
+"exclus": [
+"sauce",
+"soupe",
+"plat"
+],
+"icone": "🍪"
+},
+{
+"nom": "Cookies",
+"synonymes": [
+"cookie"
+],
+"famille": "Biscuits",
+"categorie": "Biscuits & gâteaux",
+"rayon": "Biscuits & gâteaux",
+"exclus": [
+"sauce",
+"soupe",
+"plat"
+],
+"icone": "🍪"
+},
+{
+"nom": "Speculoos",
+"synonymes": [
+"spéculoos",
+"speculos"
+],
+"famille": "Biscuits",
+"categorie": "Biscuits & gâteaux",
+"rayon": "Biscuits & gâteaux",
+"exclus": [
+"sauce",
+"soupe",
+"plat"
+],
+"icone": "🍪"
+},
+{
+"nom": "Biscuits fourrés",
+"synonymes": [
+"oreo",
+"prince",
+"fourré"
+],
+"famille": "Biscuits",
+"categorie": "Biscuits & gâteaux",
+"rayon": "Biscuits & gâteaux",
+"exclus": [
+"sauce",
+"soupe",
+"plat"
+],
+"icone": "🍪"
+},
+{
+"nom": "Gaufrettes",
+"synonymes": [
+"gaufrette"
+],
+"famille": "Biscuits",
+"categorie": "Biscuits & gâteaux",
+"rayon": "Biscuits & gâteaux",
+"exclus": [
+"sauce",
+"soupe",
+"plat"
+],
+"icone": "🧇"
+},
+{
+"nom": "Biscuits secs",
+"synonymes": [
+"boudoirs",
+"boudoir"
+],
+"famille": "Biscuits",
+"categorie": "Biscuits & gâteaux",
+"rayon": "Biscuits & gâteaux",
+"exclus": [
+"sauce",
+"soupe",
+"plat"
+],
+"icone": "🍪"
+},
+{
+"nom": "Galettes de riz",
+"synonymes": [
+"galette de riz"
+],
+"famille": "Biscuits",
+"categorie": "Biscuits & gâteaux",
+"rayon": "Biscuits & gâteaux",
+"exclus": [
+"sauce",
+"soupe",
+"plat"
+],
+"icone": "🍘"
+},
+{
+"nom": "Tablette de chocolat noir",
+"synonymes": [
+"chocolat noir"
+],
+"famille": "Chocolat",
+"categorie": "Biscuits & gâteaux",
+"rayon": "Biscuits & gâteaux",
+"exclus": [
+"sauce",
+"soupe",
+"plat"
+],
+"icone": "🍫"
+},
+{
+"nom": "Tablette de chocolat au lait",
+"synonymes": [
+"chocolat au lait"
+],
+"famille": "Chocolat",
+"categorie": "Biscuits & gâteaux",
+"rayon": "Biscuits & gâteaux",
+"exclus": [
+"sauce",
+"soupe",
+"plat"
+],
+"icone": "🍫"
+},
+{
+"nom": "Barres chocolatées",
+"synonymes": [
+"snickers",
+"mars",
+"twix",
+"kitkat"
+],
+"famille": "Chocolat",
+"categorie": "Biscuits & gâteaux",
+"rayon": "Biscuits & gâteaux",
+"exclus": [
+"sauce",
+"soupe",
+"plat"
+],
+"icone": "🍫"
+},
+{
+"nom": "Chocolats assortis",
+"synonymes": [
+"bonbons de chocolat",
+"papillotes"
+],
+"famille": "Chocolat",
+"categorie": "Biscuits & gâteaux",
+"rayon": "Biscuits & gâteaux",
+"exclus": [
+"sauce",
+"soupe",
+"plat"
+],
+"icone": "🍫"
+},
+{
+"nom": "Bonbons gélifiés",
+"synonymes": [
+"haribo",
+"gélifié"
+],
+"famille": "Confiseries",
+"categorie": "Biscuits & gâteaux",
+"rayon": "Biscuits & gâteaux",
+"exclus": [
+"sauce",
+"soupe",
+"plat"
+],
+"icone": "🍬"
+},
+{
+"nom": "Réglisse",
+"synonymes": [
+"reglisse"
+],
+"famille": "Confiseries",
+"categorie": "Biscuits & gâteaux",
+"rayon": "Biscuits & gâteaux",
+"exclus": [
+"sauce",
+"soupe",
+"plat"
+],
+"icone": "🍬"
+},
+{
+"nom": "Caramels",
+"synonymes": [
+"caramel",
+"toffee"
+],
+"famille": "Confiseries",
+"categorie": "Biscuits & gâteaux",
+"rayon": "Biscuits & gâteaux",
+"exclus": [
+"sauce",
+"soupe",
+"plat"
+],
+"icone": "🍬"
+},
+{
+"nom": "Chewing-gum",
+"synonymes": [
+"chewing gum",
+"chewing"
+],
+"famille": "Confiseries",
+"categorie": "Biscuits & gâteaux",
+"rayon": "Biscuits & gâteaux",
+"exclus": [
+"sauce",
+"soupe",
+"plat"
+],
+"icone": "🍬"
+},
+{
+"nom": "Guimauves",
+"synonymes": [
+"marshmallow",
+"chamallow"
+],
+"famille": "Confiseries",
+"categorie": "Biscuits & gâteaux",
+"rayon": "Biscuits & gâteaux",
+"exclus": [
+"sauce",
+"soupe",
+"plat"
+],
+"icone": "🍬"
+},
+{
+"nom": "Sucettes",
+"synonymes": [
+"sucette",
+"lollipop"
+],
+"famille": "Confiseries",
+"categorie": "Biscuits & gâteaux",
+"rayon": "Biscuits & gâteaux",
+"exclus": [
+"sauce",
+"soupe",
+"plat"
+],
+"icone": "🍭"
+},
+{
+"nom": "Madeleines",
+"synonymes": [
+"madeleine"
+],
+"famille": "Gâteaux",
+"categorie": "Biscuits & gâteaux",
+"rayon": "Biscuits & gâteaux",
+"exclus": [
+"sauce",
+"soupe",
+"plat"
+],
+"icone": "🍪"
+},
+{
+"nom": "Cake",
+"synonymes": [
+"cakes",
+"quatre-quarts",
+"quatre quarts"
+],
+"famille": "Gâteaux",
+"categorie": "Biscuits & gâteaux",
+"rayon": "Biscuits & gâteaux",
+"exclus": [
+"sauce",
+"soupe",
+"plat"
+],
+"icone": "🍰"
+},
+{
+"nom": "Pain d'épices",
+"synonymes": [
+"pain d epices"
+],
+"famille": "Gâteaux",
+"categorie": "Biscuits & gâteaux",
+"rayon": "Biscuits & gâteaux",
+"exclus": [
+"sauce",
+"soupe",
+"plat"
+],
+"icone": "🍪"
+},
+{
+"nom": "Brownies",
+"synonymes": [
+"brownie"
+],
+"famille": "Gâteaux",
+"categorie": "Biscuits & gâteaux",
+"rayon": "Biscuits & gâteaux",
+"exclus": [
+"sauce",
+"soupe",
+"plat"
+],
+"icone": "🍫"
+},
+{
+"nom": "Muffins",
+"synonymes": [
+"muffin"
+],
+"famille": "Gâteaux",
+"categorie": "Biscuits & gâteaux",
+"rayon": "Biscuits & gâteaux",
+"exclus": [
+"sauce",
+"soupe",
+"plat"
+],
+"icone": "🧁"
+},
+{
+"nom": "Gaufres",
+"synonymes": [
+"gaufre"
+],
+"famille": "Gâteaux",
+"categorie": "Biscuits & gâteaux",
+"rayon": "Biscuits & gâteaux",
+"exclus": [
+"sauce",
+"soupe",
+"plat"
+],
+"icone": "🧇"
+},
+{
+"nom": "Crêpes",
+"synonymes": [
+"crepes",
+"crêpe"
+],
+"famille": "Gâteaux",
+"categorie": "Biscuits & gâteaux",
+"rayon": "Biscuits & gâteaux",
+"exclus": [
+"sauce",
+"soupe",
+"plat"
+],
+"icone": "🥞"
+},
+{
+"nom": "Barres de céréales",
+"synonymes": [
+"barre de céréales",
+"barre céréales"
+],
+"famille": "Gâteaux",
+"categorie": "Biscuits & gâteaux",
+"rayon": "Biscuits & gâteaux",
+"exclus": [
+"sauce",
+"soupe",
+"plat"
+],
+"icone": "🍪"
+},
+{
+"nom": "Tarte",
+"synonymes": [
+"tartelette",
+"tartelettes"
+],
+"famille": "Gâteaux",
+"categorie": "Biscuits & gâteaux",
+"rayon": "Biscuits & gâteaux",
+"exclus": [
+"sauce",
+"soupe",
+"plat"
+],
+"icone": "🥧"
+},
+{
+"nom": "Financiers",
+"synonymes": [
+"financier"
+],
+"famille": "Gâteaux",
+"categorie": "Biscuits & gâteaux",
+"rayon": "Biscuits & gâteaux",
+"exclus": [
+"sauce",
+"soupe",
+"plat"
+],
+"icone": "🍪"
+},
+{
+"nom": "Roulés",
+"synonymes": [
+"roulé",
+"gâteau roulé"
+],
+"famille": "Gâteaux",
+"categorie": "Biscuits & gâteaux",
+"rayon": "Biscuits & gâteaux",
+"exclus": [
+"sauce",
+"soupe",
+"plat"
+],
+"icone": "🍰"
+},
+{
+"nom": "Éclairs",
+"synonymes": [
+"éclair",
+"eclair"
+],
+"famille": "Gâteaux",
+"categorie": "Biscuits & gâteaux",
+"rayon": "Biscuits & gâteaux",
+"exclus": [
+"sauce",
+"soupe",
+"plat"
+],
+"icone": "🍰"
+}
+]
